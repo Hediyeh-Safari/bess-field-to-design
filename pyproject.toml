@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bess-field-to-design"
+version = "1.0.0"
+description = "From public battery field data to a grid-scale BESS design"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2", "pandas>=2.2,<3", "polars>=1.20", "pyarrow", "h5py", "matplotlib", "pyyaml", "pandapower>=3.1,<4", "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110

@@ -1,0 +1,10 @@
+phase,rate,computed,cycles,published,difference
+baseline,C/2.2,0.65302,5,0.66,-0.00698
+after cycle 1,C/2.2,0.61148,5,0.61,0.00148
+after cycle 2,C/2.2,0.51663,6,0.52,-0.00337
+baseline,C/4,0.65568,8,0.66,-0.00432
+after cycle 1,C/4,0.61517,5,0.62,-0.00483
+after cycle 2,C/4,0.52296,3,0.54,-0.01704
+baseline,C/6,0.64911,9,0.66,-0.01089
+after cycle 1,C/6,0.60715,5,0.61,-0.00285
+after cycle 2,C/6,0.53962,5,0.62,-0.08038

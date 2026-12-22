@@ -1,0 +1,19 @@
+interval_years,initial_blocks,initial_mwh,total_mwh,discounted_mwh,augmentations,case
+2,103,515.0,610.0,565.05962,9,lab model
+3,105,525.0,610.0,568.62622,6,lab model
+4,106,530.0,610.0,571.50176,4,lab model
+5,107,535.0,610.0,573.30217,3,lab model
+10,113,565.0,615.0,588.15967,1,lab model
+20,124,620.0,620.0,620.0,0,lab model
+2,110,550.0,825.0,689.45814,9,field-scaled
+3,113,565.0,830.0,696.70012,6,field-scaled
+4,117,585.0,835.0,707.99278,4,field-scaled
+5,121,605.0,840.0,718.31856,3,field-scaled
+10,139,695.0,865.0,773.74289,1,field-scaled
+20,184,920.0,920.0,920.0,0,field-scaled
+2,107,535.0,745.0,643.01773,9,"field-scaled, slowest estimate"
+3,110,550.0,745.0,648.75412,6,"field-scaled, slowest estimate"
+4,113,565.0,750.0,657.06878,4,"field-scaled, slowest estimate"
+5,116,580.0,750.0,663.64893,3,"field-scaled, slowest estimate"
+10,129,645.0,765.0,700.58322,1,"field-scaled, slowest estimate"
+20,158,790.0,790.0,790.0,0,"field-scaled, slowest estimate"

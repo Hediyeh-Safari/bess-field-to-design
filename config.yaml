@@ -1,0 +1,90 @@
+# All thresholds and design assumptions live here. Change them and re-run.
+data_dir: data/raw
+
+field:                       # EPRI_LFP1: 34 LFP strings, 5-minute data, 882 days
+  p_dispatch: 0.002          # median string power (1/h of system energy) that counts as "in use"
+  p_zero: 0.0002             # below this a string is idle
+  soc_empty: 0.03            # idle at or below this while discharging = energy limit, not a fault
+  soc_full: 0.97
+  max_gap_h: 0.1
+  min_dsoc: 0.5              # depth needed for a capacity estimate
+  fade_check_depths: [0.6, 0.7, 0.8]   # sensitivity of the fade rate
+  trend_bin_days: 30
+  trend_min_per_bin: 5
+  bootstrap: 4000
+  seed: 0
+  soc_reset_min: 0.03
+  outage:
+    min_samples: 3           # 15 minutes
+    lookback: 12             # 1 hour before the trip
+    together_h: 0.17         # outages starting within ~10 minutes form one group
+    outlast_factor: 3        # stays off this many times longer than its group = separate problem
+    hot_excess_c: 8
+    soc_edge: 0.05
+    temp_valid_c: [-20, 75]  # readings outside are sensor faults
+
+validation:                  # PSE Glacier, 2 MW / 4.4 MWh LFP, against PNNL-29378
+  rated_power_per_h: 0.45455 # 2 MW / 4.4 MWh
+  soc_window: [0.10, 0.82]   # window used in the PNNL report
+  phases_days:               # periods of repeated full cycles in the released record
+    baseline: [67, 83]
+    after cycle 1: [342, 351]
+    after cycle 2: [597, 606]
+  rates_per_h: {C/2.2: 0.45, C/4: 0.25, C/6: 0.167}
+  rate_tolerance: 0.06       # relative
+  step: {min_step: 0.1, reach: 0.95, hold: 30}
+
+cells:                       # Qu (2026), 9 racks x 396 LFP cells
+  files: ["202410", "202505"]
+  step_s: 60
+  tail: 0.1                  # last 10 % of each run
+  threshold_v: 0.015
+
+fleet:
+  year: 2025
+  min_mw: 20
+  rte_range: [0.5, 1.0]      # outside = reporting problem
+  max_cycles: 800
+  intersect_plants: {65734: Oberon, 65735: Oberon II, 65644: Lumina II, 65645: Lumina, 64859: Radian, 68758: Easley}
+
+guarantee:                   # ASSUMPTION: supplier contracts are not public
+  years: 10
+  retention: 0.80
+
+design:                      # ASSUMPTIONS for a hypothetical project
+  poi_mw: 100
+  duration_h: 4
+  life_years: 20
+  block_mwh: 5.0
+  discount: 0.08
+  interval_years: 5          # augmentation interval used for the design; all options are tabulated
+  intervals: [2, 3, 4, 5, 10, 20]
+  poi_pf: 0.95
+  mv:
+    kv_poi: 138
+    kv_mv: 34.5
+    kv_lv: 0.69
+    freq_hz: 60
+    grid_sc_mva: 5000
+    grid_x_r: 15
+    mpt_mva: 125
+    mpt_z: 0.085
+    mpt_x_r: 30
+    mpt_no_load_kw: 60
+    station_mva: 4.2
+    station_z: 0.065
+    station_x_r: 8
+    station_no_load_kw: 4.5
+    feeders: 5
+    spacing_m: 45
+    home_run_m: [200, 260, 320, 380, 440]
+    derating: 0.85
+    fault_clear_s: 0.25
+    v_min_pu: 0.95
+  cables:                    # typical catalogue-level values for 35 kV Al/XLPE; replace with vendor data
+    - {name: 4/0 AWG,    area_mm2: 107.2, ampacity_a: 230, x_ohm_km: 0.150, c_uf_km: 0.17}
+    - {name: 350 kcmil,  area_mm2: 177.3, ampacity_a: 305, x_ohm_km: 0.137, c_uf_km: 0.20}
+    - {name: 500 kcmil,  area_mm2: 253.4, ampacity_a: 370, x_ohm_km: 0.129, c_uf_km: 0.23}
+    - {name: 750 kcmil,  area_mm2: 380.0, ampacity_a: 460, x_ohm_km: 0.121, c_uf_km: 0.27}
+    - {name: 1000 kcmil, area_mm2: 506.7, ampacity_a: 535, x_ohm_km: 0.115, c_uf_km: 0.31}
+    - {name: 1250 kcmil, area_mm2: 633.4, ampacity_a: 590, x_ohm_km: 0.111, c_uf_km: 0.34}

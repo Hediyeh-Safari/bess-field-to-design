@@ -1,0 +1,17 @@
+{
+  "largest_difference": {
+    "phase": "after cycle 2",
+    "rate": "C/6",
+    "computed": 0.5396213888888826,
+    "cycles": 5,
+    "published": 0.62,
+    "difference": -0.08037861111111744
+  },
+  "median_abs_difference": 0.004831325757430505,
+  "step_response": {
+    "steps": 978,
+    "same_sample": 0.48773006134969327,
+    "within_one_sample": 0.967280163599182,
+    "never_reached": 0.024539877300613498
+  }
+}

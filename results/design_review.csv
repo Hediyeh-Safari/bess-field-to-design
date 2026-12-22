@@ -1,0 +1,13 @@
+check,value,limit,unit,rule,margin,pass
+"PCS station loading, all in service",0.9397,1.0,pu,max,0.0603,True
+"PCS station loading, one station out",0.97424,1.0,pu,max,0.02576,True
+Main transformer loading at the POI side,0.86601,1.0,pu,max,0.13399,True
+Highest cable loading after derating,0.97617,1.0,pu,max,0.02383,True
+Highest 34.5 kV voltage,1.02826,1.05,pu,max,0.0207,True
+Lowest 34.5 kV voltage,1.02744,0.95,pu,min,0.08151,True
+Highest PCS terminal voltage,1.05706,1.1,pu,max,0.03903,True
+Smallest cable against fault heating,177.3,122.2866,mm2,min,0.44987,True
+Lowest POI energy over project life,400.5595,400.0,MWh,min,0.0014,True
+"POI power, difference from pandapower",4e-05,0.001,pu,max,0.95625,True
+"Losses, difference from pandapower",0.00344,0.01,pu,max,0.65602,True
+"Fault current, difference from pandapower",0.0,0.001,pu,max,1.0,True

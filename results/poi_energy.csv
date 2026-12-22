@@ -1,0 +1,121 @@
+case,year,when,poi_mwh
+lab model,0,start,435.194
+lab model,0,end,423.015
+lab model,1,start,423.015
+lab model,1,end,416.28
+lab model,2,start,416.28
+lab model,2,end,410.608
+lab model,3,start,410.608
+lab model,3,end,405.514
+lab model,4,start,405.514
+lab model,4,end,400.803
+lab model,5,start,425.207
+lab model,5,end,420.092
+lab model,6,start,420.092
+lab model,6,end,415.5
+lab model,7,start,415.5
+lab model,7,end,411.142
+lab model,8,start,411.142
+lab model,8,end,406.962
+lab model,9,start,406.962
+lab model,9,end,402.927
+lab model,10,start,423.264
+lab model,10,end,418.783
+lab model,11,start,418.783
+lab model,11,end,414.663
+lab model,12,start,414.663
+lab model,12,end,410.686
+lab model,13,start,410.686
+lab model,13,end,406.819
+lab model,14,start,406.819
+lab model,14,end,403.045
+lab model,15,start,419.314
+lab model,15,end,415.165
+lab model,16,start,415.165
+lab model,16,end,411.292
+lab model,17,start,411.292
+lab model,17,end,407.524
+lab model,18,start,407.524
+lab model,18,end,403.836
+lab model,19,start,403.836
+lab model,19,end,400.217
+field-scaled,0,start,492.107
+field-scaled,0,end,460.619
+field-scaled,1,start,460.619
+field-scaled,1,end,443.206
+field-scaled,2,start,443.206
+field-scaled,2,end,428.542
+field-scaled,3,start,428.542
+field-scaled,3,end,415.372
+field-scaled,4,start,415.372
+field-scaled,4,end,403.192
+field-scaled,5,start,464.197
+field-scaled,5,end,448.836
+field-scaled,6,start,448.836
+field-scaled,6,end,435.78
+field-scaled,7,start,435.78
+field-scaled,7,end,423.518
+field-scaled,8,start,423.518
+field-scaled,8,end,411.817
+field-scaled,9,start,411.817
+field-scaled,9,end,400.559
+field-scaled,10,start,465.632
+field-scaled,10,end,450.577
+field-scaled,11,start,450.577
+field-scaled,11,end,437.696
+field-scaled,12,start,437.696
+field-scaled,12,end,425.451
+field-scaled,13,start,425.451
+field-scaled,13,end,413.645
+field-scaled,14,start,413.645
+field-scaled,14,end,402.184
+field-scaled,15,start,467.256
+field-scaled,15,end,451.921
+field-scaled,16,start,451.921
+field-scaled,16,end,438.697
+field-scaled,17,start,438.697
+field-scaled,17,end,426.058
+field-scaled,18,start,426.058
+field-scaled,18,end,413.815
+field-scaled,19,start,413.815
+field-scaled,19,end,401.883
+"field-scaled, slowest estimate",0,start,471.783
+"field-scaled, slowest estimate",0,end,447.314
+"field-scaled, slowest estimate",1,start,447.314
+"field-scaled, slowest estimate",1,end,433.783
+"field-scaled, slowest estimate",2,start,433.783
+"field-scaled, slowest estimate",2,end,422.387
+"field-scaled, slowest estimate",3,start,422.387
+"field-scaled, slowest estimate",3,end,412.154
+"field-scaled, slowest estimate",4,start,412.154
+"field-scaled, slowest estimate",4,end,402.689
+"field-scaled, slowest estimate",5,start,451.494
+"field-scaled, slowest estimate",5,end,440.059
+"field-scaled, slowest estimate",6,start,440.059
+"field-scaled, slowest estimate",6,end,430.191
+"field-scaled, slowest estimate",7,start,430.191
+"field-scaled, slowest estimate",7,end,420.896
+"field-scaled, slowest estimate",8,start,420.896
+"field-scaled, slowest estimate",8,end,412.014
+"field-scaled, slowest estimate",9,start,412.014
+"field-scaled, slowest estimate",9,end,403.46
+"field-scaled, slowest estimate",10,start,448.198
+"field-scaled, slowest estimate",10,end,437.597
+"field-scaled, slowest estimate",11,start,437.597
+"field-scaled, slowest estimate",11,end,428.268
+"field-scaled, slowest estimate",12,start,428.268
+"field-scaled, slowest estimate",12,end,419.345
+"field-scaled, slowest estimate",13,start,419.345
+"field-scaled, slowest estimate",13,end,410.714
+"field-scaled, slowest estimate",14,start,410.714
+"field-scaled, slowest estimate",14,end,402.317
+"field-scaled, slowest estimate",15,start,447.055
+"field-scaled, slowest estimate",15,end,436.538
+"field-scaled, slowest estimate",16,start,436.538
+"field-scaled, slowest estimate",16,end,427.232
+"field-scaled, slowest estimate",17,start,427.232
+"field-scaled, slowest estimate",17,end,418.284
+"field-scaled, slowest estimate",18,start,418.284
+"field-scaled, slowest estimate",18,end,409.587
+"field-scaled, slowest estimate",19,start,409.587
+"field-scaled, slowest estimate",19,end,401.09

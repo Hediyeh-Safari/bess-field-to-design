@@ -1,0 +1,974 @@
+string,block,start_h,end_h,samples,lost_energy,charging,soc_start,temp_excess_c,command_removed,group_strings,group_blocks,outlasted,evidence,start_day
+1426-4,1426,3728.8333,3729.5833,10,0.0059,True,0.4503,1.9412,True,1,1,False,"single string, no visible precursor",155.3681
+1426-4,1426,3752.9167,3753.0833,3,0.0018,True,0.4849,1.5538,True,1,1,False,"single string, no visible precursor",156.3715
+1426-4,1426,3753.5833,3753.8333,4,0.0023,True,0.5086,-0.9389,True,1,1,False,"single string, no visible precursor",156.3993
+1426-4,1426,3776.8333,3777.25,6,0.0036,True,0.5051,1.9918,True,1,1,False,"single string, no visible precursor",157.3681
+1426-4,1426,3777.4167,3777.75,5,0.0029,True,0.5181,-0.7745,True,1,1,False,"single string, no visible precursor",157.3924
+1426-4,1426,3778.0833,3778.3333,4,0.0009,True,0.5607,-0.735,True,1,1,False,"single string, no visible precursor",157.4201
+1426-4,1426,3785.0,3785.8333,11,0.0067,False,,0.8,True,1,1,False,"single string, no visible precursor",157.7083
+1426-4,1426,3800.75,3801.0833,5,0.0031,True,0.4197,2.0678,True,1,1,False,"single string, no visible precursor",158.3646
+1426-4,1426,3801.5,3899.1667,416,0.1909,True,0.4466,-1.3943,True,1,1,False,"single string, no visible precursor",158.3958
+1426-4,1426,3900.1667,3900.9167,10,0.0049,True,0.4775,-4.7296,True,1,1,False,"single string, no visible precursor",162.5069
+1426-4,1426,3922.3333,3983.9167,290,0.1442,True,,-0.6173,True,1,1,False,"single string, no visible precursor",163.4306
+1426-4,1426,4042.0,4045.0,37,0.0205,True,,-0.3484,True,1,1,False,"single string, no visible precursor",168.4167
+1425-1,1425,4504.9167,4539.0,220,0.1018,False,0.8262,-0.0367,True,1,1,False,"single string, no visible precursor",187.7049
+1423-2,1423,7094.0833,7094.3333,4,0.0025,True,0.5192,-2.3739,True,1,1,False,"single string, no visible precursor",295.5868
+1423-2,1423,7116.6667,7116.8333,3,0.0019,True,0.5439,1.6542,True,1,1,False,"single string, no visible precursor",296.5278
+1421-2,1421,7126.9167,7140.5833,57,0.0199,True,,-3.5191,True,1,1,False,"single string, no visible precursor",296.9549
+1423-2,1423,7141.25,7141.4167,3,0.0019,True,0.3602,-2.4834,True,1,1,False,"single string, no visible precursor",297.5521
+1423-2,1423,7142.5833,7143.0,6,0.003,True,0.3787,-5.6635,True,1,1,False,"single string, no visible precursor",297.6076
+1421-2,1421,7146.9167,7148.75,13,0.0026,False,0.182,-5.4397,True,1,1,False,"single string, no visible precursor",297.7882
+1420-1,1420,7158.5833,7164.1667,33,0.0147,False,0.237,-0.1058,True,12,3,False,several blocks together,298.2743
+1420-2,1420,7158.5833,7164.1667,33,0.0147,False,0.2381,-0.088,True,12,3,False,several blocks together,298.2743
+1421-2,1421,7158.5833,7164.1667,33,0.0147,False,0.2076,-6.42,True,12,3,False,several blocks together,298.2743
+1420-3,1420,7158.5833,7164.1667,33,0.0147,False,0.234,0.0328,True,12,3,False,several blocks together,298.2743
+1422-4,1422,7158.6667,7164.1667,32,0.0144,False,0.2299,0.4195,True,12,3,False,several blocks together,298.2778
+1421-3,1421,7158.6667,7164.1667,32,0.0144,False,0.2377,0.4195,True,12,3,False,several blocks together,298.2778
+1422-1,1422,7158.6667,7164.1667,32,0.0144,False,0.2328,-0.0899,True,12,3,False,several blocks together,298.2778
+1422-2,1422,7158.6667,7164.1667,32,0.0144,False,0.2362,0.1207,True,12,3,False,several blocks together,298.2778
+1421-4,1421,7158.6667,7164.1667,32,0.0144,False,0.2369,0.4396,True,12,3,False,several blocks together,298.2778
+1422-3,1422,7158.6667,7164.1667,32,0.0144,False,0.2313,0.2689,True,12,3,False,several blocks together,298.2778
+1420-4,1420,7158.6667,7164.1667,32,0.0144,False,0.2339,0.4219,True,12,3,False,several blocks together,298.2778
+1421-1,1421,7158.6667,7164.1667,32,0.0144,False,0.2361,0.2072,True,12,3,False,several blocks together,298.2778
+1423-1,1423,7183.0,7190.1667,44,0.0213,False,0.2458,1.8463,True,8,2,False,several blocks together,299.2917
+1424-4,1424,7183.0833,7190.1667,43,0.021,False,0.242,1.1658,True,8,2,False,several blocks together,299.2951
+1424-1,1424,7183.0833,7192.6667,53,0.0262,False,0.2364,1.7461,True,8,2,False,several blocks together,299.2951
+1424-2,1424,7183.0833,7190.1667,43,0.021,False,0.2406,1.7,True,8,2,False,several blocks together,299.2951
+1424-3,1424,7183.0833,7190.1667,43,0.021,False,0.2422,0.8279,True,8,2,False,several blocks together,299.2951
+1423-3,1423,7183.0833,7192.4167,50,0.0244,False,0.2405,-3.4873,True,8,2,False,several blocks together,299.2951
+1423-2,1423,7183.0833,7190.1667,43,0.021,False,0.2173,1.9197,True,8,2,False,several blocks together,299.2951
+1423-4,1423,7183.0833,7190.1667,43,0.021,False,0.2465,1.3648,True,8,2,False,several blocks together,299.2951
+1423-2,1423,7199.0,7384.1667,1050,0.4504,True,0.1221,-7.6944,True,1,1,False,"single string, no visible precursor",299.9583
+1425-1,1425,7207.0833,7212.3333,42,0.018,False,0.9153,0.2364,True,8,2,False,several blocks together,300.2951
+1425-2,1425,7207.1667,7212.3333,41,0.0177,False,0.9134,0.2979,True,8,2,False,several blocks together,300.2986
+1425-4,1425,7207.1667,7212.3333,41,0.0177,False,0.9117,3.3038,True,8,2,False,several blocks together,300.2986
+1426-1,1426,7207.1667,7212.3333,41,0.0177,False,0.9125,0.2637,True,8,2,False,several blocks together,300.2986
+1425-3,1425,7207.1667,7212.3333,41,0.0177,False,0.913,0.2979,True,8,2,False,several blocks together,300.2986
+1426-2,1426,7207.1667,7212.3333,41,0.0177,False,0.9115,0.2916,True,8,2,False,several blocks together,300.2986
+1426-3,1426,7207.1667,7212.3333,41,0.0177,False,0.912,0.2916,True,8,2,False,several blocks together,300.2986
+1426-4,1426,7207.1667,7212.3333,41,0.0177,False,0.9111,0.1602,True,8,2,False,several blocks together,300.2986
+1427-2,1427,7231.1667,7236.3333,40,0.0171,False,0.352,1.4686,True,6,2,False,several blocks together,301.2986
+1427-1,1427,7231.1667,7236.3333,40,0.0171,False,0.3538,1.1995,True,6,2,False,several blocks together,301.2986
+1428-1,1428,7231.1667,7236.3333,40,0.0171,False,0.3513,0.9239,True,6,2,False,several blocks together,301.2986
+1427-4,1427,7231.1667,7236.3333,40,0.0171,False,0.3522,2.2895,True,6,2,False,several blocks together,301.2986
+1427-3,1427,7231.1667,7236.3333,40,0.0171,False,0.3532,4.4752,True,6,2,False,several blocks together,301.2986
+1428-2,1428,7231.25,7236.3333,39,0.0168,False,0.3492,1.4302,True,6,2,False,several blocks together,301.3021
+1420-2,1420,7255.0833,7265.5833,81,0.044,False,0.2823,-2.424,True,12,3,False,several blocks together,302.2951
+1420-3,1420,7255.0833,7265.5,80,0.0434,False,0.2777,0.1288,True,12,3,False,several blocks together,302.2951
+1420-4,1420,7255.0833,7265.5,80,0.0434,False,0.2789,0.1037,True,12,3,False,several blocks together,302.2951
+1421-1,1421,7255.0833,7265.5,80,0.0434,False,0.2788,0.376,True,12,3,False,several blocks together,302.2951
+1421-2,1421,7255.0833,7265.5,80,0.0434,False,0.2595,-9.9168,True,12,3,False,several blocks together,302.2951
+1420-1,1420,7255.0833,7265.5,80,0.0434,False,0.2805,-1.9187,True,12,3,False,several blocks together,302.2951
+1421-4,1421,7255.0833,7265.5,80,0.0434,False,0.2773,0.6063,True,12,3,False,several blocks together,302.2951
+1421-3,1421,7255.0833,7265.5,80,0.0434,False,0.2774,0.8797,True,12,3,False,several blocks together,302.2951
+1422-3,1422,7255.1667,7265.5,79,0.0431,False,0.2763,0.6605,True,12,3,False,several blocks together,302.2986
+1422-4,1422,7255.1667,7265.5,79,0.0431,False,0.2742,0.629,True,12,3,False,several blocks together,302.2986
+1422-1,1422,7255.1667,7265.5,79,0.0431,False,0.2756,0.243,True,12,3,False,several blocks together,302.2986
+1422-2,1422,7255.1667,7265.5,79,0.0431,False,0.2777,-1.8484,True,12,3,False,several blocks together,302.2986
+1421-2,1421,7342.9167,7358.9167,89,0.0403,True,0.223,0.1818,True,1,1,False,"single string, no visible precursor",305.9549
+1420-3,1420,7351.0833,7358.9167,63,0.0321,False,0.2796,0.6143,True,11,3,False,several blocks together,306.2951
+1420-1,1420,7351.0833,7358.9167,63,0.0321,False,0.2829,0.563,True,11,3,False,several blocks together,306.2951
+1422-4,1422,7351.0833,7358.9167,63,0.0321,False,0.2772,1.0219,True,11,3,False,several blocks together,306.2951
+1421-1,1421,7351.0833,7358.9167,63,0.0321,False,0.281,1.0195,True,11,3,False,several blocks together,306.2951
+1421-4,1421,7351.0833,7358.9167,63,0.0321,False,0.2799,0.9938,True,11,3,False,several blocks together,306.2951
+1421-3,1421,7351.0833,7358.9167,63,0.0321,False,0.2801,1.0783,True,11,3,False,several blocks together,306.2951
+1422-1,1422,7351.0833,7358.9167,63,0.0321,False,0.2819,0.535,True,11,3,False,several blocks together,306.2951
+1422-2,1422,7351.0833,7358.9167,63,0.0321,False,0.2824,0.5195,True,11,3,False,several blocks together,306.2951
+1420-2,1420,7351.0833,7358.9167,63,0.0321,False,0.3291,0.258,True,11,3,False,several blocks together,306.2951
+1422-3,1422,7351.0833,7358.9167,63,0.0321,False,0.2777,0.7474,True,11,3,False,several blocks together,306.2951
+1420-4,1420,7351.0833,7358.9167,63,0.0321,False,0.2814,0.6488,True,11,3,False,several blocks together,306.2951
+1423-3,1423,7375.25,7384.3333,66,0.0358,False,0.136,1.7631,True,11,3,False,several blocks together,307.3021
+1423-1,1423,7375.25,7384.3333,66,0.0358,False,0.1366,1.6852,True,11,3,False,several blocks together,307.3021
+1420-2,1420,7375.25,7384.3333,66,0.0358,False,0.1127,-2.9284,True,11,3,False,several blocks together,307.3021
+1420-1,1420,7375.25,7384.3333,66,0.0358,False,0.1164,-1.93,True,11,3,False,several blocks together,307.3021
+1420-3,1420,7375.25,7384.3333,66,0.0358,False,0.1151,-3.5168,True,11,3,False,several blocks together,307.3021
+1420-4,1420,7375.25,7384.3333,66,0.0358,False,0.1158,-2.5745,True,11,3,False,several blocks together,307.3021
+1423-4,1423,7375.3333,7384.3333,65,0.0355,False,0.1371,1.4333,True,11,3,False,several blocks together,307.3056
+1424-2,1424,7375.3333,7405.0,172,0.0818,False,0.1343,1.2568,True,11,3,False,several blocks together,307.3056
+1424-3,1424,7375.3333,7384.3333,65,0.0355,False,0.1354,0.4686,True,11,3,False,several blocks together,307.3056
+1424-1,1424,7375.3333,7384.3333,65,0.0355,False,0.1349,1.4686,True,11,3,False,several blocks together,307.3056
+1424-4,1424,7375.3333,7384.3333,65,0.0355,False,0.1346,1.2663,True,11,3,False,several blocks together,307.3056
+1426-2,1426,7399.3333,7404.75,31,0.0157,False,0.1282,1.4887,True,11,3,False,several blocks together,308.3056
+1424-1,1424,7399.3333,7404.6667,30,0.0151,False,0.1013,-3.0,True,11,3,False,several blocks together,308.3056
+1425-2,1425,7399.3333,7404.6667,30,0.0151,False,0.1268,0.5333,True,11,3,False,several blocks together,308.3056
+1424-3,1424,7399.3333,7404.6667,30,0.0151,False,0.0997,-2.9741,True,11,3,False,several blocks together,308.3056
+1424-4,1424,7399.3333,7404.6667,30,0.0151,False,0.1003,-1.7385,True,11,3,False,several blocks together,308.3056
+1425-1,1425,7399.3333,7404.6667,30,0.0151,False,0.13,0.6878,True,11,3,False,several blocks together,308.3056
+1426-4,1426,7399.3333,7404.75,31,0.0157,False,0.1286,0.3921,True,11,3,False,several blocks together,308.3056
+1426-3,1426,7399.3333,7404.75,31,0.0157,False,0.1246,-0.3543,True,11,3,False,several blocks together,308.3056
+1425-4,1425,7399.3333,7404.6667,30,0.0151,False,0.1259,0.8977,True,11,3,False,several blocks together,308.3056
+1426-1,1426,7399.3333,7404.6667,30,0.0151,False,0.1246,0.4308,True,11,3,False,several blocks together,308.3056
+1425-3,1425,7399.5,7404.6667,28,0.0146,False,0.1176,-0.3619,True,11,3,False,several blocks together,308.3125
+1427-2,1427,7426.9167,7427.5,8,0.0041,True,,1.7335,True,6,2,False,several blocks together,309.4549
+1427-3,1427,7426.9167,7427.5,8,0.0041,True,0.0,0.2335,True,6,2,False,several blocks together,309.4549
+1427-4,1427,7426.9167,7427.5,8,0.0041,True,,-1.6025,True,6,2,False,several blocks together,309.4549
+1427-1,1427,7426.9167,7427.5,8,0.0041,True,0.0011,1.4335,True,6,2,False,several blocks together,309.4549
+1428-2,1428,7426.9167,7427.5,8,0.0041,True,,-1.8,True,6,2,False,several blocks together,309.4549
+1428-1,1428,7426.9167,7427.5,8,0.0041,True,0.0012,1.7335,True,6,2,False,several blocks together,309.4549
+1421-1,1421,7668.0,7669.0833,14,0.006,True,,-0.022,True,4,1,False,one block together,319.5
+1421-2,1421,7668.0,7669.0833,14,0.006,True,,-0.1952,True,4,1,False,one block together,319.5
+1421-4,1421,7668.0,7669.0833,14,0.006,True,,0.8,True,4,1,False,one block together,319.5
+1421-3,1421,7668.0,7669.0833,14,0.006,True,,1.0,True,4,1,False,one block together,319.5
+1424-1,1424,8245.25,8298.8333,315,0.1589,True,0.2546,-0.2358,True,1,1,False,"single string, no visible precursor",343.5521
+1421-1,1421,9343.25,9345.5,28,0.0152,True,0.106,0.1255,True,8,2,False,several blocks together,389.3021
+1420-1,1420,9343.25,9345.5,28,0.0152,True,0.1051,0.731,True,8,2,False,several blocks together,389.3021
+1420-3,1420,9343.25,9345.5,28,0.0152,True,0.1045,0.1756,True,8,2,False,several blocks together,389.3021
+1420-2,1420,9343.25,9345.5,28,0.0152,True,0.105,0.0884,True,8,2,False,several blocks together,389.3021
+1421-2,1421,9343.25,9345.5,28,0.0152,True,0.1062,0.2567,True,8,2,False,several blocks together,389.3021
+1421-3,1421,9343.25,9345.5,28,0.0152,True,0.1126,0.3994,True,8,2,False,several blocks together,389.3021
+1421-4,1421,9343.25,9345.5,28,0.0152,True,0.1079,0.0771,True,8,2,False,several blocks together,389.3021
+1420-4,1420,9343.25,9345.5,28,0.0152,True,0.1057,0.1573,True,8,2,False,several blocks together,389.3021
+1422-4,1422,9367.25,9370.3333,38,0.0199,True,0.0,0.0282,True,8,2,False,several blocks together,390.3021
+1423-3,1423,9367.25,9370.6667,42,0.022,True,0.0,0.421,True,8,2,False,several blocks together,390.3021
+1423-4,1423,9367.25,9370.6667,42,0.022,True,0.0,0.3113,True,8,2,False,several blocks together,390.3021
+1423-2,1423,9367.25,9370.6667,42,0.022,True,0.0,0.3092,True,8,2,False,several blocks together,390.3021
+1422-1,1422,9367.25,9370.3333,38,0.0199,True,0.0,0.3737,True,8,2,False,several blocks together,390.3021
+1422-3,1422,9367.25,9370.3333,38,0.0199,True,0.0,0.4006,True,8,2,False,several blocks together,390.3021
+1423-1,1423,9367.25,9370.6667,42,0.022,True,0.0,0.121,True,8,2,False,several blocks together,390.3021
+1422-2,1422,9367.25,9370.3333,38,0.0199,True,0.0,0.2027,True,8,2,False,several blocks together,390.3021
+1424-1,1424,9370.9167,9371.8333,12,0.0051,True,0.7108,3.9163,True,8,2,False,several blocks together,390.4549
+1424-4,1424,9370.9167,9371.8333,12,0.0051,True,0.7545,1.8162,True,8,2,False,several blocks together,390.4549
+1424-3,1424,9370.9167,9371.8333,12,0.0051,True,0.75,1.4954,True,8,2,False,several blocks together,390.4549
+1425-4,1425,9370.9167,9371.8333,12,0.0051,True,0.7524,1.5903,True,8,2,False,several blocks together,390.4549
+1425-1,1425,9370.9167,9371.8333,12,0.0051,True,0.7427,2.2602,True,8,2,False,several blocks together,390.4549
+1425-2,1425,9370.9167,9371.8333,12,0.0051,True,0.7505,0.9968,True,8,2,False,several blocks together,390.4549
+1425-3,1425,9370.9167,9371.8333,12,0.0051,True,0.6902,0.9091,True,8,2,False,several blocks together,390.4549
+1424-2,1424,9370.9167,9371.8333,12,0.0051,True,0.7503,1.0569,True,8,2,False,several blocks together,390.4549
+1426-4,1426,9415.9167,9417.6667,22,0.0126,True,,-1.0188,True,8,2,False,several blocks together,392.3299
+1427-4,1427,9415.9167,9417.75,23,0.013,True,,2.1797,True,8,2,False,several blocks together,392.3299
+1426-3,1426,9415.9167,9417.6667,22,0.0126,True,,3.5473,True,8,2,False,several blocks together,392.3299
+1426-2,1426,9415.9167,9417.6667,22,0.0126,True,,1.0151,True,8,2,False,several blocks together,392.3299
+1426-1,1426,9415.9167,9417.6667,22,0.0126,True,,3.3341,True,8,2,False,several blocks together,392.3299
+1427-3,1427,9415.9167,9417.6667,22,0.0126,True,,0.8473,True,8,2,False,several blocks together,392.3299
+1427-2,1427,9415.9167,9417.6667,22,0.0126,True,,1.9473,True,8,2,False,several blocks together,392.3299
+1427-1,1427,9415.9167,9417.6667,22,0.0126,True,,2.4545,True,8,2,False,several blocks together,392.3299
+1421-4,1421,9417.9167,9419.0833,15,0.0073,True,0.4389,7.277,True,4,1,False,one block together,392.4132
+1421-1,1421,9417.9167,9419.0833,15,0.0073,True,0.4391,1.5314,True,4,1,False,one block together,392.4132
+1421-2,1421,9417.9167,9419.0833,15,0.0073,True,0.4386,5.7628,True,4,1,False,one block together,392.4132
+1421-3,1421,9417.9167,9419.3333,18,0.0085,True,0.44,0.3921,True,4,1,False,one block together,392.4132
+1425-2,1425,9738.75,10404.0,3252,1.5518,False,0.533,19.8326,True,1,1,False,"single string, hotter than peers",405.7812
+1420-4,1420,10351.0,10353.0,25,0.0123,True,,0.3854,True,4,1,False,one block together,431.2917
+1420-1,1420,10351.0,10353.0,25,0.0123,True,,1.8759,True,4,1,False,one block together,431.2917
+1420-3,1420,10351.0,10353.0,25,0.0123,True,,-1.2702,True,4,1,False,one block together,431.2917
+1420-2,1420,10351.0,10353.0,25,0.0123,True,,5.7214,True,4,1,False,one block together,431.2917
+1423-2,1423,10374.9167,10377.9167,37,0.0224,True,,-0.3591,True,8,2,False,several blocks together,432.2882
+1423-1,1423,10374.9167,10377.9167,37,0.0224,True,,1.3729,True,8,2,False,several blocks together,432.2882
+1423-3,1423,10374.9167,10377.9167,37,0.0224,True,,5.5034,True,8,2,False,several blocks together,432.2882
+1421-4,1421,10374.9167,10377.9167,37,0.0224,True,,3.7551,True,8,2,False,several blocks together,432.2882
+1421-3,1421,10374.9167,10377.9167,37,0.0224,True,,-1.3181,True,8,2,False,several blocks together,432.2882
+1423-4,1423,10374.9167,10377.9167,37,0.0224,True,,-0.6461,True,8,2,False,several blocks together,432.2882
+1421-1,1421,10374.9167,10377.9167,37,0.0224,True,,-2.1099,True,8,2,False,several blocks together,432.2882
+1421-2,1421,10374.9167,10377.9167,37,0.0224,True,,1.7356,True,8,2,False,several blocks together,432.2882
+1425-1,1425,10400.9167,10404.0,38,0.0213,True,,-3.7926,True,7,2,False,several blocks together,433.3715
+1424-4,1424,10400.9167,10404.0,38,0.0213,True,,-4.0246,True,7,2,False,several blocks together,433.3715
+1424-3,1424,10400.9167,10404.0,38,0.0213,True,,-4.974,True,7,2,False,several blocks together,433.3715
+1424-1,1424,10400.9167,10404.0,38,0.0213,True,0.1287,5.4587,True,7,2,False,several blocks together,433.3715
+1424-2,1424,10400.9167,10404.0,38,0.0213,True,,0.701,True,7,2,False,several blocks together,433.3715
+1425-3,1425,10400.9167,10404.0,38,0.0213,True,,-2.8982,True,7,2,False,several blocks together,433.3715
+1425-4,1425,10400.9167,10404.0,38,0.0213,True,,-4.1892,True,7,2,False,several blocks together,433.3715
+1426-1,1426,10425.0,10427.0,25,0.0147,True,,1.3249,True,8,2,False,several blocks together,434.375
+1427-2,1427,10425.0,10427.0,25,0.0147,True,,-0.7696,True,8,2,False,several blocks together,434.375
+1427-3,1427,10425.0,10428.0,36,0.0207,True,,-0.2877,True,8,2,False,several blocks together,434.375
+1427-4,1427,10425.0,10428.0,36,0.0207,True,,2.3188,True,8,2,False,several blocks together,434.375
+1427-1,1427,10425.0,10427.0,25,0.0147,True,,1.0904,True,8,2,False,several blocks together,434.375
+1426-3,1426,10425.0,10427.0,25,0.0147,True,,-1.0633,True,8,2,False,several blocks together,434.375
+1426-2,1426,10425.0,10427.0,25,0.0147,True,,-0.3575,True,8,2,False,several blocks together,434.375
+1426-4,1426,10425.0,10427.0,25,0.0147,True,,-0.3868,True,8,2,False,several blocks together,434.375
+1423-4,1423,10426.8333,10427.75,11,0.0066,True,0.4471,2.854,True,8,2,False,several blocks together,434.4514
+1423-2,1423,10426.8333,10427.75,11,0.0066,True,0.4446,3.4748,True,8,2,False,several blocks together,434.4514
+1423-3,1423,10426.8333,10427.75,11,0.0066,True,0.4461,8.1069,True,8,2,False,several blocks together,434.4514
+1423-1,1423,10426.8333,10428.0,14,0.0077,True,0.4526,4.4823,True,8,2,False,several blocks together,434.4514
+1422-3,1422,10426.9167,10427.8333,11,0.0066,True,0.4673,4.3634,True,8,2,False,several blocks together,434.4549
+1422-2,1422,10426.9167,10427.8333,11,0.0066,True,0.4513,8.5216,True,8,2,False,several blocks together,434.4549
+1422-4,1422,10426.9167,10428.0,13,0.0071,True,0.5093,3.6707,True,8,2,False,several blocks together,434.4549
+1422-1,1422,10426.9167,10427.8333,11,0.0066,True,0.4666,4.1865,True,8,2,False,several blocks together,434.4549
+1420-2,1420,10461.0833,10499.0,126,0.0624,False,0.825,2.2192,True,1,1,False,"single string, no visible precursor",435.8785
+1420-2,1420,10506.5833,10506.8333,4,0.0021,False,0.8195,3.354,True,1,1,False,"single string, no visible precursor",437.7743
+1420-2,1420,10507.0,10507.1667,3,0.0017,False,0.8193,2.9278,True,1,1,False,"single string, no visible precursor",437.7917
+1420-2,1420,10507.6667,10507.9167,4,0.0026,False,0.8193,0.306,True,1,1,False,"single string, no visible precursor",437.8194
+1420-2,1420,10508.0833,10508.25,3,0.0019,False,0.8192,-0.7577,True,1,1,False,"single string, no visible precursor",437.8368
+1420-2,1420,10508.6667,10508.8333,3,0.0019,False,0.8191,-1.6658,True,1,1,False,"single string, no visible precursor",437.8611
+1420-2,1420,10509.0833,10509.25,3,0.0008,False,0.819,-3.4675,True,1,1,False,"single string, no visible precursor",437.8785
+1420-2,1420,10509.75,10521.8333,38,0.0209,False,0.8191,-2.9451,True,1,1,False,"single string, no visible precursor",437.9062
+1420-2,1420,10522.4167,10523.0,8,0.0044,True,0.8181,-4.2632,True,1,1,False,"single string, no visible precursor",438.434
+1420-2,1420,10530.1667,10530.4167,4,0.0021,False,0.818,3.282,True,1,1,False,"single string, no visible precursor",438.7569
+1420-2,1420,10530.8333,10531.0833,4,0.0023,False,0.8179,3.0809,True,1,1,False,"single string, no visible precursor",438.7847
+1420-2,1420,10531.25,10531.4167,3,0.0019,False,0.8179,2.0666,True,1,1,False,"single string, no visible precursor",438.8021
+1420-2,1420,10531.8333,10532.0,3,0.0019,False,0.8178,0.2958,True,1,1,False,"single string, no visible precursor",438.8264
+1420-2,1420,10532.25,10532.5,4,0.0026,False,0.8176,-1.561,True,1,1,False,"single string, no visible precursor",438.8438
+1420-2,1420,10535.25,10546.9167,58,0.0279,False,0.817,2.2579,True,1,1,False,"single string, no visible precursor",438.9688
+1420-2,1420,10549.5,10556.5,35,0.0189,True,0.8163,3.6767,True,1,1,False,"single string, no visible precursor",439.5625
+1420-2,1420,10556.8333,10557.5,9,0.0031,False,0.8159,-1.4858,True,1,1,False,"single string, no visible precursor",439.8681
+1420-2,1420,10557.6667,10557.8333,3,0.0007,False,0.8157,-0.9163,True,1,1,False,"single string, no visible precursor",439.9028
+1420-2,1420,10569.1667,10570.0833,12,0.0036,True,0.815,2.1129,True,1,1,False,"single string, no visible precursor",440.3819
+1420-2,1420,10571.0833,10596.6667,110,0.06,True,0.8152,3.4912,True,1,1,False,"single string, no visible precursor",440.4618
+1420-2,1420,10596.9167,10597.25,5,0.0018,True,0.8136,-5.6721,True,1,1,False,"single string, no visible precursor",441.5382
+1420-2,1420,10600.0,10600.1667,3,0.0012,False,0.8139,4.233,True,1,1,False,"single string, no visible precursor",441.6667
+1420-2,1420,10600.5833,10600.75,3,0.0015,False,0.8139,3.118,True,1,1,False,"single string, no visible precursor",441.691
+1420-2,1420,10601.3333,10601.5,3,0.0019,False,0.8141,2.156,True,1,1,False,"single string, no visible precursor",441.7222
+1420-2,1420,10601.9167,10602.1667,4,0.0025,False,0.8138,0.4038,True,1,1,False,"single string, no visible precursor",441.7465
+1422-4,1422,10639.0833,10939.9167,1179,0.5811,True,,-0.2921,True,1,1,False,"single string, no visible precursor",443.2951
+1420-2,1420,10765.1667,10765.3333,3,0.0012,True,0.9568,4.728,True,1,1,False,"single string, near SOC limit",448.5486
+1422-2,1422,11359.0,11363.0833,50,0.0287,True,,4.0901,True,12,3,False,several blocks together,473.2917
+1420-4,1420,11359.0,11363.0833,50,0.0287,True,,0.447,True,12,3,False,several blocks together,473.2917
+1422-3,1422,11359.0,11363.0833,50,0.0287,True,,1.0253,True,12,3,False,several blocks together,473.2917
+1421-1,1421,11359.0,11363.0833,50,0.0287,True,,-0.1777,True,12,3,False,several blocks together,473.2917
+1422-1,1422,11359.0,11363.0833,50,0.0287,True,,0.1514,True,12,3,False,several blocks together,473.2917
+1421-2,1421,11359.0,11363.0833,50,0.0287,True,,2.4695,True,12,3,False,several blocks together,473.2917
+1421-4,1421,11359.0,11363.0833,50,0.0287,True,,0.9908,True,12,3,False,several blocks together,473.2917
+1420-2,1420,11359.0,11363.0833,50,0.0287,True,,3.0851,True,12,3,False,several blocks together,473.2917
+1421-3,1421,11359.0,11363.0833,50,0.0287,True,,-0.8968,True,12,3,False,several blocks together,473.2917
+1422-4,1422,11359.0,11363.0833,50,0.0287,True,,1.651,True,12,3,False,several blocks together,473.2917
+1420-1,1420,11359.0,11363.0833,50,0.0287,True,,0.5434,True,12,3,False,several blocks together,473.2917
+1420-3,1420,11359.0,11363.0833,50,0.0287,True,,-0.2865,True,12,3,False,several blocks together,473.2917
+1423-3,1423,11360.75,11360.9167,3,0.0019,True,0.2816,1.7072,True,1,1,False,"single string, no visible precursor",473.3646
+1427-1,1427,11383.1667,11391.9167,60,0.028,True,,-0.0027,True,8,2,False,several blocks together,474.2986
+1427-2,1427,11383.1667,11391.9167,60,0.028,True,,0.0097,True,8,2,False,several blocks together,474.2986
+1426-3,1426,11383.1667,11391.9167,60,0.028,True,,-1.0027,True,8,2,False,several blocks together,474.2986
+1427-4,1427,11383.1667,11392.0,61,0.0283,True,,0.5,True,8,2,False,several blocks together,474.2986
+1426-4,1426,11383.1667,11391.9167,60,0.028,True,,-0.7328,True,8,2,False,several blocks together,474.2986
+1427-3,1427,11383.1667,11392.3333,65,0.0301,True,,-1.1762,True,8,2,False,several blocks together,474.2986
+1426-1,1426,11383.1667,11391.9167,60,0.028,True,,-1.4101,True,8,2,False,several blocks together,474.2986
+1426-2,1426,11383.1667,11391.9167,60,0.028,True,,-0.1305,True,8,2,False,several blocks together,474.2986
+1420-2,1420,11383.5833,11384.0833,7,0.0033,True,0.0686,2.2402,True,1,1,False,"single string, no visible precursor",474.316
+1420-2,1420,11385.0833,11385.25,3,0.0014,True,0.2323,-0.5474,True,1,1,False,"single string, no visible precursor",474.3785
+1420-2,1420,11386.75,11386.9167,3,0.0015,True,0.4481,0.0614,True,1,1,False,"single string, no visible precursor",474.4479
+1427-3,1427,11409.0833,11412.0833,37,0.0193,True,,1.9289,True,6,2,False,several blocks together,475.3785
+1428-2,1428,11409.0833,11412.0833,37,0.0193,True,,11.6615,True,6,2,False,several blocks together,475.3785
+1427-1,1427,11409.0833,11412.0833,37,0.0193,True,,2.2289,True,6,2,False,several blocks together,475.3785
+1428-1,1428,11409.0833,11412.0833,37,0.0193,True,,-0.3482,True,6,2,False,several blocks together,475.3785
+1427-4,1427,11409.0833,11416.0,39,0.0199,True,,1.1756,True,6,2,False,several blocks together,475.3785
+1427-2,1427,11409.0833,11416.0,39,0.0199,True,,0.9415,True,6,2,False,several blocks together,475.3785
+1420-2,1420,11409.3333,11410.25,12,0.006,True,0.249,1.8704,True,1,1,False,"single string, no visible precursor",475.3889
+1420-2,1420,11411.25,11411.4167,3,0.0016,True,0.3506,-3.6616,True,1,1,False,"single string, no visible precursor",475.4688
+1420-2,1420,11412.0,11415.9167,3,0.0013,True,0.4424,-2.0653,True,1,1,False,"single string, no visible precursor",475.5
+1420-2,1420,11416.4167,11416.75,5,0.0028,False,0.4901,2.8215,True,1,1,False,"single string, no visible precursor",475.684
+1420-2,1420,11417.5833,11417.8333,4,0.0025,False,0.3787,2.0451,True,1,1,False,"single string, no visible precursor",475.7326
+1420-2,1420,11419.1667,11419.3333,3,0.0006,False,0.2048,-1.2226,True,1,1,False,"single string, no visible precursor",475.7986
+1428-2,1428,11419.5,11419.9167,6,0.0012,False,0.0428,8.0,True,2,2,False,several blocks together,475.8125
+1420-2,1420,11419.5,11419.6667,3,0.0006,False,0.1984,-1.1175,True,2,2,False,several blocks together,475.8125
+1420-2,1420,11433.25,11433.5833,5,0.0026,True,0.2968,-3.2699,True,1,1,False,"single string, no visible precursor",476.3854
+1420-2,1420,11434.1667,11434.5,5,0.0026,True,0.3451,-3.3426,True,1,1,False,"single string, no visible precursor",476.4236
+1420-2,1420,11435.3333,11435.5,3,0.0016,True,0.4857,-1.6894,True,1,1,False,"single string, no visible precursor",476.4722
+1420-2,1420,11442.3333,11442.5833,4,0.0021,False,0.3858,-1.8793,True,1,1,False,"single string, no visible precursor",476.7639
+1420-2,1420,11443.1667,11443.4167,4,0.0021,False,0.3173,-2.3359,True,1,1,False,"single string, no visible precursor",476.7986
+1420-2,1420,11443.5833,11443.8333,4,0.002,False,0.2901,-2.7669,True,1,1,False,"single string, no visible precursor",476.816
+1420-2,1420,11455.25,11455.6667,6,0.0032,True,0.2064,1.8414,True,1,1,False,"single string, no visible precursor",477.3021
+1420-2,1420,11455.8333,11456.1667,5,0.0026,True,0.2314,1.0588,True,1,1,False,"single string, no visible precursor",477.3264
+1420-2,1420,11456.75,11457.5,10,0.0052,True,0.3107,-0.9439,True,1,1,False,"single string, no visible precursor",477.3646
+1420-2,1420,11457.9167,11458.1667,4,0.0021,True,0.405,-5.1977,True,1,1,False,"single string, no visible precursor",477.4132
+1420-2,1420,11458.4167,11459.75,17,0.0065,True,0.405,-4.4133,True,1,1,False,"single string, no visible precursor",477.434
+1420-2,1420,11464.8333,11465.0,3,0.0016,False,0.4976,2.0124,True,1,1,False,"single string, no visible precursor",477.7014
+1420-2,1420,11466.0,11466.25,4,0.0021,False,0.4529,-1.0,True,1,1,False,"single string, no visible precursor",477.75
+1420-2,1420,11466.9167,11467.1667,4,0.0018,False,0.327,-1.1123,True,1,1,False,"single string, no visible precursor",477.7882
+1420-2,1420,11478.3333,11478.75,6,0.0031,True,0.2163,1.3119,True,1,1,False,"single string, no visible precursor",478.2639
+1420-2,1420,11488.1667,11488.4167,4,0.0021,False,0.6413,1.0429,True,1,1,False,"single string, no visible precursor",478.6736
+1420-2,1420,11503.5,11503.75,4,0.0022,True,0.1501,1.4395,True,1,1,False,"single string, no visible precursor",479.3125
+1420-2,1420,11505.0,11505.3333,5,0.0027,True,0.2109,-1.7113,True,1,1,False,"single string, no visible precursor",479.375
+1420-2,1420,11505.5,11505.8333,5,0.0027,True,0.283,-3.9914,True,1,1,False,"single string, no visible precursor",479.3958
+1420-2,1420,11506.0833,11506.5,6,0.0032,True,0.3383,-6.1002,True,1,1,False,"single string, no visible precursor",479.4201
+1420-2,1420,11506.75,11507.25,7,0.0032,True,0.3706,-5.341,True,1,1,False,"single string, no visible precursor",479.4479
+1427-2,1427,11507.0833,11516.25,52,0.0243,True,0.7942,-7.7685,True,1,1,False,"single string, no visible precursor",479.4618
+1420-2,1420,11514.0,11514.1667,3,0.0016,False,0.4986,0.6612,True,1,1,False,"single string, no visible precursor",479.75
+1420-2,1420,11514.9167,11515.5,8,0.0043,False,0.4798,-1.1997,True,1,1,False,"single string, no visible precursor",479.7882
+1420-2,1420,11515.75,11516.0,4,0.0019,False,0.4082,-1.2,True,1,1,False,"single string, no visible precursor",479.8229
+1427-2,1427,11526.9167,11536.0,57,0.0274,True,0.0,-2.6803,True,1,1,False,"single string, near SOC limit",480.2882
+1420-2,1420,11527.25,11527.4167,3,0.0016,True,0.2726,0.2485,True,1,1,False,"single string, no visible precursor",480.3021
+1420-2,1420,11528.0,11528.4167,6,0.0032,True,0.3125,-0.0486,True,1,1,False,"single string, no visible precursor",480.3333
+1420-2,1420,11528.6667,11529.0,5,0.0027,True,0.3577,-1.9106,True,1,1,False,"single string, no visible precursor",480.3611
+1420-2,1420,11529.3333,11529.75,6,0.0032,True,0.4105,-5.027,True,1,1,False,"single string, no visible precursor",480.3889
+1420-2,1420,11530.0,11530.5,7,0.0038,True,0.4786,-4.2655,True,1,1,False,"single string, no visible precursor",480.4167
+1420-2,1420,11537.6667,11538.5833,12,0.0066,False,0.5212,-1.3216,True,1,1,False,"single string, no visible precursor",480.7361
+1420-2,1420,11539.75,11539.9167,3,0.0014,False,0.3937,-4.6817,True,1,1,False,"single string, no visible precursor",480.8229
+1420-2,1420,11550.9167,11551.1667,4,0.0014,True,0.3566,3.3772,False,1,1,False,"single string, no visible precursor",481.2882
+1420-2,1420,11551.5,11551.8333,5,0.0026,True,0.3691,3.0018,True,1,1,False,"single string, no visible precursor",481.3125
+1420-2,1420,11552.0,11552.5,7,0.0036,True,0.3876,2.0734,True,1,1,False,"single string, no visible precursor",481.3333
+1420-2,1420,11552.75,11553.1667,6,0.0031,True,0.4325,-0.5848,True,1,1,False,"single string, no visible precursor",481.3646
+1420-2,1420,11553.5833,11553.8333,4,0.0021,True,0.514,-4.2583,True,1,1,False,"single string, no visible precursor",481.3993
+1420-2,1420,11554.1667,11554.6667,7,0.0037,True,0.514,-5.0106,True,1,1,False,"single string, no visible precursor",481.4236
+1420-2,1420,11555.0833,11555.5,6,0.0032,True,0.5556,-3.1298,True,1,1,False,"single string, no visible precursor",481.4618
+1420-2,1420,11560.5,11560.8333,5,0.0027,False,0.6302,2.7345,True,1,1,False,"single string, no visible precursor",481.6875
+1420-2,1420,11561.5,11561.6667,3,0.0016,False,0.5782,-0.3203,True,1,1,False,"single string, no visible precursor",481.7292
+1420-2,1420,11561.8333,11562.0,3,0.0016,False,0.5597,-1.0116,True,1,1,False,"single string, no visible precursor",481.7431
+1420-2,1420,11563.4167,11563.5833,3,0.0016,False,0.395,-1.6812,True,1,1,False,"single string, no visible precursor",481.809
+1420-2,1420,11574.1667,11574.4167,4,0.0021,True,0.2322,1.3027,True,1,1,False,"single string, no visible precursor",482.2569
+1420-2,1420,11575.25,11575.75,7,0.0036,True,0.3095,-0.8773,True,1,1,False,"single string, no visible precursor",482.3021
+1420-2,1420,11576.0833,11576.5,6,0.0032,True,0.3379,-4.0535,True,1,1,False,"single string, no visible precursor",482.3368
+1420-2,1420,11577.0833,11577.6667,8,0.0041,True,0.3985,-6.9014,True,1,1,False,"single string, no visible precursor",482.3785
+1420-2,1420,11577.8333,11578.0833,4,0.0015,True,0.4598,-5.7669,True,1,1,False,"single string, no visible precursor",482.4097
+1420-2,1420,11578.8333,11584.25,6,0.0021,True,0.5288,-1.7347,True,1,1,False,"single string, no visible precursor",482.4514
+1420-2,1420,11585.4167,11585.5833,3,0.0017,False,0.4779,-0.3511,True,1,1,False,"single string, no visible precursor",482.7257
+1420-2,1420,11587.6667,11602.0,36,0.0198,False,0.1823,-1.109,True,1,1,False,"single string, no visible precursor",482.8194
+1420-4,1420,11599.3333,11602.0,33,0.0184,True,,-1.5738,True,5,2,False,several blocks together,483.3056
+1420-1,1420,11599.3333,11602.0,33,0.0184,True,,-1.0026,True,5,2,False,several blocks together,483.3056
+1420-3,1420,11599.3333,11602.0,33,0.0184,True,,-1.4614,True,5,2,False,several blocks together,483.3056
+1428-2,1428,11599.3333,11602.0,33,0.0184,True,0.2497,10.2697,True,5,2,False,several blocks together,483.3056
+1428-1,1428,11599.3333,11602.0,33,0.0184,True,0.0,-1.6073,True,5,2,False,several blocks together,483.3056
+1427-4,1427,11602.25,11603.75,19,0.0072,True,0.6419,-0.5401,True,8,2,False,several blocks together,483.4271
+1424-1,1424,11602.25,11603.75,19,0.0072,True,0.6444,4.6049,True,8,2,False,several blocks together,483.4271
+1427-1,1427,11602.25,11603.75,19,0.0072,True,0.6363,0.6984,True,8,2,False,several blocks together,483.4271
+1427-3,1427,11602.25,11603.75,19,0.0072,True,0.6345,-0.0783,True,8,2,False,several blocks together,483.4271
+1427-2,1427,11602.25,11603.75,19,0.0072,True,0.6191,0.143,True,8,2,False,several blocks together,483.4271
+1424-3,1424,11602.3333,11603.75,18,0.0066,True,0.6527,-0.1145,True,8,2,False,several blocks together,483.4306
+1424-4,1424,11602.3333,11603.75,18,0.0066,True,0.4869,5.1536,True,8,2,False,several blocks together,483.4306
+1424-2,1424,11602.3333,11603.75,18,0.0066,True,0.6547,-0.1099,True,8,2,False,several blocks together,483.4306
+1422-3,1422,11603.5,11603.75,4,0.0008,True,0.8387,2.3059,True,1,1,False,"single string, no visible precursor",483.4792
+1422-2,1422,11632.75,11632.9167,3,0.0014,False,0.2171,17.3486,False,1,1,False,"single string, hotter than peers",484.6979
+1422-2,1422,11633.0833,11633.25,3,0.0014,False,0.2136,17.2287,False,1,1,False,"single string, hotter than peers",484.7118
+1422-2,1422,11633.6667,11633.8333,3,0.0017,False,0.2075,16.5411,False,1,1,False,"single string, hotter than peers",484.7361
+1422-2,1422,11634.25,11634.4167,3,0.0014,False,0.2021,15.4605,False,1,1,False,"single string, hotter than peers",484.7604
+1422-2,1422,11634.5833,11921.0,1137,0.5525,False,0.1999,15.0122,True,1,1,False,"single string, hotter than peers",484.7743
+1423-1,1423,11850.25,11913.5,266,0.1358,False,0.8561,4.6138,True,1,1,False,"single string, no visible precursor",493.7604
+1420-4,1420,11897.5,11898.0833,8,0.0043,False,0.8614,3.1654,True,1,1,False,"single string, no visible precursor",495.7292
+1420-4,1420,11898.5,11913.75,63,0.0364,False,0.8563,3.0,True,1,1,False,"single string, no visible precursor",495.7708
+1422-2,1422,11921.1667,11921.3333,3,0.0015,False,0.3547,5.2389,True,1,1,False,"single string, no visible precursor",496.7153
+1422-2,1422,11921.75,11922.0833,5,0.0026,False,0.3413,5.0752,True,1,1,False,"single string, no visible precursor",496.7396
+1422-2,1422,11922.3333,12372.8333,2042,0.8924,False,0.3313,4.1583,True,1,1,False,"single string, no visible precursor",496.7639
+1424-1,1424,11960.5,11960.75,4,0.0009,True,0.9574,5.469,True,1,1,False,"single string, near SOC limit",498.3542
+1424-1,1424,12078.5833,12078.75,3,0.0009,True,0.9669,5.5021,True,1,1,False,"single string, near SOC limit",503.2743
+1428-2,1428,12116.8333,12117.0,3,0.0011,False,0.0666,-0.4967,True,2,2,False,several blocks together,504.8681
+1422-4,1422,12116.8333,12117.0,3,0.0011,False,0.0647,1.1931,True,2,2,False,several blocks together,504.8681
+1424-1,1424,12198.8333,12199.0833,3,0.0006,True,0.9572,8.3495,True,1,1,False,"single string, hotter than peers",508.2847
+1424-4,1424,12370.1667,12370.9167,10,0.0028,True,0.8259,-0.2808,True,4,1,False,one block together,515.4236
+1424-2,1424,12370.1667,12370.9167,10,0.0028,True,0.8249,0.7212,True,4,1,False,one block together,515.4236
+1424-3,1424,12370.1667,12370.9167,10,0.0028,True,0.8253,-1.4158,True,4,1,False,one block together,515.4236
+1424-1,1424,12370.1667,12370.9167,10,0.0028,True,0.8246,4.9313,True,4,1,False,one block together,515.4236
+1422-3,1422,12372.0833,12372.8333,10,0.0025,False,,7.4044,True,3,1,False,one block together,515.5035
+1422-4,1422,12372.0833,12372.8333,10,0.0025,False,,0.9769,True,3,1,False,one block together,515.5035
+1422-1,1422,12372.0833,12372.8333,10,0.0025,False,,-0.144,True,3,1,False,one block together,515.5035
+1426-4,1426,12374.0,12375.75,22,0.0059,False,,-0.1503,True,4,1,False,one block together,515.5833
+1426-2,1426,12374.0,12375.5,19,0.0052,False,,-0.2721,True,4,1,False,one block together,515.5833
+1426-3,1426,12374.0,12375.5,19,0.0052,False,,0.5689,True,4,1,False,one block together,515.5833
+1426-1,1426,12374.0,12375.5,19,0.0052,False,,0.1524,True,4,1,False,one block together,515.5833
+1421-2,1421,12391.5833,12393.5,22,0.0116,True,0.4745,2.4269,True,4,1,False,one block together,516.316
+1421-4,1421,12391.5833,12393.6667,24,0.012,True,0.4742,4.4726,True,4,1,False,one block together,516.316
+1421-3,1421,12391.6667,12393.5,21,0.011,True,0.4718,-0.7304,True,4,1,False,one block together,516.3194
+1421-1,1421,12391.6667,12393.5,21,0.011,True,0.4787,0.7123,True,4,1,False,one block together,516.3194
+1420-2,1420,12393.5833,12393.75,3,0.0006,False,0.8318,1.3817,True,4,1,False,one block together,516.3993
+1420-1,1420,12393.5833,12393.75,3,0.0006,False,0.8102,0.6099,True,4,1,False,one block together,516.3993
+1420-4,1420,12393.5833,12393.75,3,0.0006,False,0.8062,2.1663,True,4,1,False,one block together,516.3993
+1420-3,1420,12393.5833,12393.75,3,0.0006,False,0.8032,0.6187,True,4,1,False,one block together,516.3993
+1425-1,1425,12396.0833,12397.4167,17,0.005,False,,-0.9852,True,5,2,False,several blocks together,516.5035
+1425-3,1425,12396.0833,12397.5,18,0.0054,False,,2.0813,True,5,2,False,several blocks together,516.5035
+1425-4,1425,12396.0833,12397.75,21,0.0063,False,,0.2783,True,5,2,False,several blocks together,516.5035
+1425-2,1425,12396.0833,12397.75,21,0.0063,False,,-2.3347,True,5,2,False,several blocks together,516.5035
+1420-2,1420,12396.1667,12396.5,5,0.0015,False,0.8351,-1.4787,True,5,2,False,several blocks together,516.5069
+1427-2,1427,12397.5833,12397.9167,5,0.0015,False,0.6246,0.6367,True,4,1,False,one block together,516.566
+1427-3,1427,12397.5833,12397.9167,5,0.0015,False,0.6565,2.9498,True,4,1,False,one block together,516.566
+1427-4,1427,12397.5833,12397.9167,5,0.0015,False,0.6394,1.7116,True,4,1,False,one block together,516.566
+1427-1,1427,12397.5833,12397.9167,5,0.0015,False,0.637,0.4183,True,4,1,False,one block together,516.566
+1420-2,1420,12399.0833,12399.3333,4,0.0009,False,0.616,-0.8581,True,1,1,False,"single string, no visible precursor",516.6285
+1425-4,1425,12422.0,12423.0,13,0.0036,False,,0.7634,True,4,1,False,one block together,517.5833
+1425-3,1425,12422.0,12423.0,13,0.0036,False,,3.8554,True,4,1,False,one block together,517.5833
+1425-2,1425,12422.0,12423.25,16,0.0044,False,,-4.4875,True,4,1,False,one block together,517.5833
+1425-1,1425,12422.0,12423.0,13,0.0036,False,,1.312,True,4,1,False,one block together,517.5833
+1426-3,1426,12439.6667,12441.9167,26,0.0119,False,0.55,-0.1163,True,4,1,False,one block together,518.3194
+1426-2,1426,12439.6667,12441.9167,26,0.0119,False,0.5502,0.3049,True,4,1,False,one block together,518.3194
+1426-1,1426,12439.6667,12441.9167,26,0.0119,False,0.5527,0.8081,True,4,1,False,one block together,518.3194
+1426-4,1426,12439.6667,12441.9167,26,0.0119,False,0.5504,-3.3,True,4,1,False,one block together,518.3194
+1424-1,1424,12465.1667,12465.5,5,0.0032,True,0.7143,5.0202,True,1,1,False,"single string, no visible precursor",519.3819
+1427-3,1427,12537.9167,13064.3333,3061,1.0707,True,0.6498,2.5045,True,1,1,False,"single string, no visible precursor",522.4132
+1424-1,1424,12540.3333,12540.5,3,0.0009,True,0.9564,11.3667,True,1,1,False,"single string, hotter than peers",522.5139
+1422-2,1422,12556.75,12557.0,4,0.0019,True,,-1.0737,True,1,1,False,"single string, no visible precursor",523.1979
+1423-2,1423,13039.4167,13043.3333,30,0.0151,True,0.5809,5.2185,True,4,1,False,one block together,543.309
+1423-4,1423,13039.4167,13043.3333,30,0.0151,True,0.5787,2.4866,True,4,1,False,one block together,543.309
+1423-3,1423,13039.4167,13043.3333,30,0.0151,True,0.5771,1.1898,True,4,1,False,one block together,543.309
+1423-1,1423,13039.4167,13047.5833,58,0.0278,True,0.5762,-0.8117,True,4,1,False,one block together,543.309
+1420-1,1420,13042.9167,13047.9167,38,0.0167,False,0.6617,0.8738,True,4,2,False,several blocks together,543.4549
+1427-1,1427,13043.0,13047.25,29,0.0142,False,0.9829,1.132,True,4,2,False,several blocks together,543.4583
+1427-2,1427,13043.0,13064.3333,149,0.0576,False,0.9778,0.453,True,4,2,True,stayed off after a shared trip,543.4583
+1427-4,1427,13043.0,13047.6667,34,0.0157,False,0.9765,1.9529,True,4,2,False,several blocks together,543.4583
+1421-4,1421,13063.5833,13064.3333,10,0.0038,True,0.8692,2.2564,True,4,1,False,one block together,544.316
+1421-1,1421,13063.5833,13064.3333,10,0.0038,True,0.8628,-1.6335,True,4,1,False,one block together,544.316
+1421-2,1421,13063.5833,13064.3333,10,0.0038,True,0.8717,4.6664,True,4,1,False,one block together,544.316
+1421-3,1421,13063.5833,13064.3333,10,0.0038,True,0.8636,2.161,True,4,1,False,one block together,544.316
+1424-2,1424,13088.1667,13088.75,8,0.0015,True,,-1.6166,True,4,1,False,one block together,545.3403
+1424-3,1424,13088.1667,13095.9167,43,0.0149,True,,0.7791,True,4,1,False,one block together,545.3403
+1424-4,1424,13088.1667,13095.9167,43,0.0149,True,,0.045,True,4,1,False,one block together,545.3403
+1424-1,1424,13088.1667,13113.8333,132,0.0419,True,,42.9968,True,4,1,True,stayed off after a shared trip,545.3403
+1421-2,1421,13092.9167,13093.5833,9,0.0042,False,,-1.0723,True,12,3,False,several blocks together,545.5382
+1421-3,1421,13092.9167,13093.5833,9,0.0042,False,,-0.4003,True,12,3,False,several blocks together,545.5382
+1422-4,1422,13092.9167,13093.5833,9,0.0042,False,,1.8658,True,12,3,False,several blocks together,545.5382
+1420-2,1420,13092.9167,13093.5833,9,0.0042,False,,-1.1398,True,12,3,False,several blocks together,545.5382
+1421-4,1421,13092.9167,13093.5833,9,0.0042,False,,2.9384,True,12,3,False,several blocks together,545.5382
+1422-1,1422,13092.9167,13093.5833,9,0.0042,False,,0.8107,True,12,3,False,several blocks together,545.5382
+1422-2,1422,13092.9167,13093.5833,9,0.0042,False,,2.6923,True,12,3,False,several blocks together,545.5382
+1421-1,1421,13092.9167,13093.5833,9,0.0042,False,,-3.0801,True,12,3,False,several blocks together,545.5382
+1420-4,1420,13092.9167,13093.5833,9,0.0042,False,,0.3496,True,12,3,False,several blocks together,545.5382
+1422-3,1422,13092.9167,13093.5833,9,0.0042,False,,1.668,True,12,3,False,several blocks together,545.5382
+1420-1,1420,13092.9167,13093.5833,9,0.0042,False,,0.9287,True,12,3,False,several blocks together,545.5382
+1420-3,1420,13092.9167,13093.5833,9,0.0042,False,,-1.8047,True,12,3,False,several blocks together,545.5382
+1424-2,1424,13093.6667,13095.9167,26,0.0092,False,0.7074,-2.4426,True,1,1,False,"single string, no visible precursor",545.5694
+1424-4,1424,13111.5833,13113.8333,25,0.0084,False,0.7689,-4.9906,True,3,1,False,one block together,546.316
+1424-2,1424,13111.5833,13113.8333,25,0.0084,False,0.7392,-3.4212,True,3,1,False,one block together,546.316
+1424-3,1424,13111.5833,13113.8333,25,0.0084,False,0.7701,-4.3102,True,3,1,False,one block together,546.316
+1421-4,1421,14219.9167,14220.3333,6,0.003,True,,-0.4291,True,12,3,False,several blocks together,592.4965
+1420-4,1420,14219.9167,14220.3333,6,0.003,True,,1.5627,True,12,3,False,several blocks together,592.4965
+1422-2,1422,14219.9167,14220.3333,6,0.003,True,,1.1523,True,12,3,False,several blocks together,592.4965
+1422-1,1422,14219.9167,14220.3333,6,0.003,True,,2.2627,True,12,3,False,several blocks together,592.4965
+1420-2,1420,14219.9167,14220.3333,6,0.003,True,,-1.8409,True,12,3,False,several blocks together,592.4965
+1422-4,1422,14219.9167,14220.3333,6,0.003,True,,1.9068,True,12,3,False,several blocks together,592.4965
+1421-3,1421,14219.9167,14220.3333,6,0.003,True,,-1.4291,True,12,3,False,several blocks together,592.4965
+1421-1,1421,14219.9167,14220.3333,6,0.003,True,,-0.9045,True,12,3,False,several blocks together,592.4965
+1420-3,1420,14219.9167,14220.3333,6,0.003,True,,-0.4829,True,12,3,False,several blocks together,592.4965
+1422-3,1422,14219.9167,14220.3333,6,0.003,True,,2.4991,True,12,3,False,several blocks together,592.4965
+1420-1,1420,14219.9167,14220.3333,6,0.003,True,,-3.7155,True,12,3,False,several blocks together,592.4965
+1421-2,1421,14219.9167,14220.3333,6,0.003,True,,2.0135,True,12,3,False,several blocks together,592.4965
+1423-4,1423,14220.3333,14221.3333,5,0.0024,True,0.4,0.3698,True,1,1,False,"single string, no visible precursor",592.5139
+1423-2,1423,14221.0833,14221.3333,4,0.0021,True,,0.2581,True,7,2,False,several blocks together,592.5451
+1423-3,1423,14221.0833,14221.3333,4,0.0021,True,,5.7489,True,7,2,False,several blocks together,592.5451
+1424-4,1424,14221.0833,14221.3333,4,0.0021,True,,0.8763,True,7,2,False,several blocks together,592.5451
+1424-1,1424,14221.0833,14221.3333,4,0.0021,True,,7.7992,True,7,2,False,several blocks together,592.5451
+1424-2,1424,14221.0833,14221.3333,4,0.0021,True,,2.7211,True,7,2,False,several blocks together,592.5451
+1424-3,1424,14221.0833,14221.3333,4,0.0021,True,,1.3525,True,7,2,False,several blocks together,592.5451
+1423-1,1423,14221.0833,14221.3333,4,0.0021,True,,-0.5809,True,7,2,False,several blocks together,592.5451
+1426-4,1426,14242.9167,14294.4167,194,0.0894,True,,-2.0445,True,8,2,True,stayed off after a shared trip,593.4549
+1426-3,1426,14242.9167,14246.5,37,0.0228,True,,1.8,True,8,2,False,several blocks together,593.4549
+1427-3,1427,14242.9167,14246.5,37,0.0228,True,,-1.3481,True,8,2,False,several blocks together,593.4549
+1427-1,1427,14242.9167,14246.5,37,0.0228,True,,0.9501,True,8,2,False,several blocks together,593.4549
+1426-1,1426,14242.9167,14246.5,37,0.0228,True,,1.9042,True,8,2,False,several blocks together,593.4549
+1426-2,1426,14242.9167,14246.5,37,0.0228,True,,0.307,True,8,2,False,several blocks together,593.4549
+1427-4,1427,14242.9167,14246.5833,38,0.0234,True,,-1.2,True,8,2,False,several blocks together,593.4549
+1427-2,1427,14242.9167,14246.5,37,0.0228,True,,-0.5742,True,8,2,False,several blocks together,593.4549
+1428-1,1428,14246.5,14251.6667,39,0.0135,True,0.6823,-0.411,True,6,2,True,stayed off after a shared trip,593.6042
+1424-4,1424,14246.5,14247.0,6,0.0034,True,0.7649,2.104,True,6,2,False,several blocks together,593.6042
+1424-2,1424,14246.5,14247.0,6,0.0034,True,0.7626,1.3436,True,6,2,False,several blocks together,593.6042
+1424-1,1424,14246.5,14247.0,6,0.0034,True,0.7338,7.5059,True,6,2,False,several blocks together,593.6042
+1424-3,1424,14246.5,14247.0,6,0.0034,True,0.7606,0.3148,True,6,2,False,several blocks together,593.6042
+1428-2,1428,14246.5,14247.0,6,0.0034,True,0.7539,1.8372,True,6,2,False,several blocks together,593.6042
+1423-4,1423,14267.9167,14270.8333,35,0.0208,True,0.3066,1.1415,True,7,2,False,several blocks together,594.4965
+1423-1,1423,14267.9167,14270.8333,35,0.0208,True,,0.3326,True,7,2,False,several blocks together,594.4965
+1423-2,1423,14267.9167,14270.8333,35,0.0208,True,,0.4105,True,7,2,False,several blocks together,594.4965
+1423-3,1423,14267.9167,14270.8333,35,0.0208,True,,2.6471,True,7,2,False,several blocks together,594.4965
+1426-2,1426,14267.9167,14270.8333,35,0.0208,True,,0.4556,True,7,2,False,several blocks together,594.4965
+1426-1,1426,14267.9167,14270.8333,35,0.0208,True,,-1.1132,True,7,2,False,several blocks together,594.4965
+1426-3,1426,14267.9167,14270.8333,35,0.0208,True,,-1.3843,True,7,2,False,several blocks together,594.4965
+1426-1,1426,14276.9167,14294.4167,25,0.0147,False,0.0349,-7.3074,True,1,1,False,"single string, near SOC limit",594.8715
+1420-2,1420,14291.9167,14294.4167,24,0.0145,True,,-1.3296,True,6,2,False,several blocks together,595.4965
+1426-2,1426,14291.9167,14294.4167,24,0.0145,True,,0.3986,True,6,2,False,several blocks together,595.4965
+1420-4,1420,14291.9167,14294.4167,24,0.0145,True,,-1.0355,True,6,2,False,several blocks together,595.4965
+1420-3,1420,14291.9167,14294.4167,24,0.0145,True,,1.0526,True,6,2,False,several blocks together,595.4965
+1420-1,1420,14291.9167,14294.4167,24,0.0145,True,,0.8492,True,6,2,False,several blocks together,595.4965
+1426-3,1426,14291.9167,14294.4167,24,0.0145,True,,2.217,True,6,2,False,several blocks together,595.4965
+1426-4,1426,14297.5833,14320.5,20,0.0096,False,,-9.5,True,1,1,False,"single string, no visible precursor",595.7326
+1422-3,1422,14315.3333,14316.3333,13,0.0076,True,,12.5541,True,7,2,False,several blocks together,596.4722
+1426-3,1426,14315.3333,14316.3333,13,0.0076,True,,3.7531,True,7,2,False,several blocks together,596.4722
+1426-1,1426,14315.3333,14316.3333,13,0.0076,True,,-3.4876,True,7,2,False,several blocks together,596.4722
+1422-1,1422,14315.3333,14315.6667,5,0.0028,True,,0.8106,True,7,2,False,several blocks together,596.4722
+1426-2,1426,14315.3333,14316.3333,13,0.0076,True,,1.1581,True,7,2,False,several blocks together,596.4722
+1422-4,1422,14315.3333,14315.6667,5,0.0028,True,,-0.6498,True,7,2,False,several blocks together,596.4722
+1422-2,1422,14315.3333,14315.6667,5,0.0028,True,,1.7957,True,7,2,False,several blocks together,596.4722
+1428-1,1428,14533.0833,14538.1667,55,0.0202,True,0.6125,0.6538,True,1,1,False,"single string, no visible precursor",605.5451
+1422-2,1422,14535.1667,14535.5833,6,0.0012,False,,6.9537,True,1,1,False,"single string, no visible precursor",605.6319
+1422-2,1422,14535.75,14537.75,25,0.0063,False,0.9873,7.1108,True,1,1,False,"single string, near SOC limit",605.6562
+1422-2,1422,14538.3333,14539.8333,19,0.0048,False,0.9181,5.0,True,1,1,False,"single string, no visible precursor",605.7639
+1422-2,1422,14575.0833,14580.3333,52,0.0145,False,,9.8972,True,1,1,False,"single string, hotter than peers",607.2951
+1422-2,1422,14580.5,14591.4167,60,0.0185,True,,6.6668,True,1,1,False,"single string, no visible precursor",607.5208
+1422-2,1422,14591.5833,14592.4167,11,0.0054,True,,4.733,True,1,1,False,"single string, no visible precursor",607.9826
+1422-2,1422,14592.5833,14604.5,47,0.0132,True,,-0.2843,True,1,1,False,"single string, no visible precursor",608.0243
+1422-2,1422,14604.6667,14605.5,11,0.007,True,,3.5325,True,1,1,False,"single string, no visible precursor",608.5278
+1422-2,1422,14605.6667,15255.9167,2627,1.0304,True,,-2.7769,True,1,1,False,"single string, no visible precursor",608.5694
+1424-4,1424,14911.4167,14914.9167,39,0.0132,False,0.9198,3.0064,True,8,2,False,several blocks together,621.309
+1424-3,1424,14911.4167,14914.9167,39,0.0132,False,0.9255,-0.2579,True,8,2,False,several blocks together,621.309
+1424-1,1424,14911.4167,14917.9167,40,0.0135,False,0.9255,1.6473,True,8,2,False,several blocks together,621.309
+1424-2,1424,14911.4167,14914.9167,39,0.0132,False,0.908,2.3903,True,8,2,False,several blocks together,621.309
+1425-2,1425,14911.4167,14914.9167,39,0.0132,False,0.9207,6.4767,True,8,2,False,several blocks together,621.309
+1425-3,1425,14911.4167,14914.9167,39,0.0132,False,0.9241,1.7605,True,8,2,False,several blocks together,621.309
+1425-1,1425,14911.4167,14914.9167,39,0.0132,False,0.9187,-0.0887,True,8,2,False,several blocks together,621.309
+1425-4,1425,14911.4167,14914.9167,39,0.0132,False,0.9211,1.7896,True,8,2,False,several blocks together,621.309
+1423-3,1423,14917.9167,14918.6667,10,0.0056,True,,1.678,True,7,2,False,several blocks together,621.5799
+1422-3,1422,14917.9167,14918.6667,10,0.0056,True,,6.9242,True,7,2,False,several blocks together,621.5799
+1422-4,1422,14917.9167,14918.6667,10,0.0056,True,,1.1708,True,7,2,False,several blocks together,621.5799
+1423-4,1423,14917.9167,14918.6667,10,0.0056,True,,40.5,True,7,2,False,several blocks together,621.5799
+1423-1,1423,14917.9167,14918.6667,10,0.0056,True,,3.8891,True,7,2,False,several blocks together,621.5799
+1423-2,1423,14917.9167,14918.6667,10,0.0056,True,,2.1389,True,7,2,False,several blocks together,621.5799
+1422-1,1422,14917.9167,14918.6667,10,0.0056,True,,-1.0002,True,7,2,False,several blocks together,621.5799
+1421-1,1421,14935.5,14940.9167,41,0.0123,False,0.7094,0.1438,True,8,2,False,several blocks together,622.3125
+1421-3,1421,14935.5,14940.9167,41,0.0123,False,0.7,1.6027,True,8,2,False,several blocks together,622.3125
+1421-2,1421,14935.5,14940.9167,41,0.0123,False,0.7083,1.0027,True,8,2,False,several blocks together,622.3125
+1420-3,1420,14935.5,14940.9167,41,0.0123,False,0.7139,-0.0028,True,8,2,False,several blocks together,622.3125
+1420-4,1420,14935.5,14940.9167,41,0.0123,False,0.7145,1.0752,True,8,2,False,several blocks together,622.3125
+1421-4,1421,14935.5,14940.9167,41,0.0123,False,0.7031,-1.4177,True,8,2,False,several blocks together,622.3125
+1420-1,1420,14935.5,14940.9167,41,0.0123,False,0.73,-3.115,True,8,2,False,several blocks together,622.3125
+1420-2,1420,14935.5,14940.9167,41,0.0123,False,0.7249,-1.446,True,8,2,False,several blocks together,622.3125
+1422-4,1422,14939.0833,14940.9167,23,0.0064,True,0.381,-1.3522,True,1,1,False,"single string, no visible precursor",622.4618
+1421-1,1421,14960.9167,14966.5833,22,0.009,False,0.7296,0.2903,True,7,2,False,several blocks together,623.3715
+1421-4,1421,14960.9167,14966.5833,22,0.009,False,0.7278,1.3423,True,7,2,False,several blocks together,623.3715
+1422-3,1422,14960.9167,14966.5833,22,0.009,False,0.7287,7.0174,True,7,2,False,several blocks together,623.3715
+1421-2,1421,14960.9167,14966.5833,22,0.009,False,0.728,4.8444,True,7,2,False,several blocks together,623.3715
+1422-1,1422,14960.9167,14966.5833,22,0.009,False,0.7301,-1.5568,True,7,2,False,several blocks together,623.3715
+1421-3,1421,14960.9167,14966.5833,22,0.009,False,0.7276,7.3726,True,7,2,False,several blocks together,623.3715
+1422-4,1422,14960.9167,14966.5833,22,0.009,False,0.7183,1.5752,True,7,2,False,several blocks together,623.3715
+1423-4,1423,14966.0833,14966.25,3,0.0018,True,0.5452,0.6964,True,1,1,False,"single string, no visible precursor",623.5868
+1420-3,1420,15135.9167,15251.0,487,0.2349,True,0.1246,-8.0078,True,1,1,False,"single string, no visible precursor",630.6632
+1425-1,1425,15208.5833,15208.8333,4,0.0024,True,0.8534,1.2721,True,1,1,False,"single string, no visible precursor",633.691
+1422-3,1422,15251.0,15255.9167,44,0.0183,False,0.4749,5.5811,True,3,1,False,one block together,635.4583
+1422-1,1422,15251.0,15255.9167,44,0.0183,False,0.4824,1.5333,True,3,1,False,one block together,635.4583
+1422-4,1422,15251.0,15255.9167,44,0.0183,False,0.4743,0.1062,True,3,1,False,one block together,635.4583
+1423-2,1423,15303.0,15303.1667,3,0.0019,False,0.5418,-4.1798,True,1,1,False,"single string, no visible precursor",637.625
+1425-1,1425,15303.5833,15304.6667,14,0.0089,False,0.7237,0.1966,True,1,1,False,"single string, no visible precursor",637.6493
+1424-3,1424,15440.6667,16146.0,4377,1.5402,False,0.1602,-0.4603,True,1,1,False,"single string, no visible precursor",643.3611
+1423-2,1423,15614.9167,15615.1667,4,0.0009,False,0.6921,-3.2,True,1,1,False,"single string, no visible precursor",650.6215
+1423-2,1423,15637.75,15638.0833,5,0.0021,True,0.6073,2.7902,True,1,1,False,"single string, no visible precursor",651.5729
+1423-2,1423,16088.8333,16097.0833,74,0.0256,True,0.6552,0.7248,True,7,2,False,several blocks together,670.3681
+1423-1,1423,16088.8333,16097.0833,74,0.0256,True,0.6567,0.0008,True,7,2,False,several blocks together,670.3681
+1424-1,1424,16088.8333,16097.0833,74,0.0256,True,0.6557,0.5317,True,7,2,False,several blocks together,670.3681
+1423-4,1423,16088.8333,16097.0833,74,0.0256,True,0.6546,0.0042,True,7,2,False,several blocks together,670.3681
+1423-3,1423,16088.8333,16097.5833,80,0.0288,True,0.6571,0.6801,True,7,2,False,several blocks together,670.3681
+1424-2,1424,16088.8333,16097.0833,74,0.0256,True,0.6559,0.9191,True,7,2,False,several blocks together,670.3681
+1424-4,1424,16088.8333,16097.0833,74,0.0256,True,0.6563,0.9315,True,7,2,False,several blocks together,670.3681
+1423-2,1423,16097.3333,16097.5833,4,0.0019,False,0.6462,10.5057,True,1,1,False,"single string, hotter than peers",670.7222
+1423-1,1423,16111.5,16121.0,68,0.0248,False,0.0522,-1.2806,True,7,2,False,several blocks together,671.3125
+1423-2,1423,16111.5,16121.0,68,0.0248,False,0.056,-2.8413,True,7,2,False,several blocks together,671.3125
+1423-3,1423,16111.5,16121.0,68,0.0248,False,0.0517,1.3037,True,7,2,False,several blocks together,671.3125
+1424-1,1424,16111.5,16121.0,68,0.0248,False,0.0509,1.8272,True,7,2,False,several blocks together,671.3125
+1424-2,1424,16111.5,16121.0,68,0.0248,False,0.0511,-1.7688,True,7,2,False,several blocks together,671.3125
+1424-4,1424,16111.5,16121.0,68,0.0248,False,0.0517,-1.4149,True,7,2,False,several blocks together,671.3125
+1423-4,1423,16111.5,16121.0,68,0.0248,False,0.0525,-2.4796,True,7,2,False,several blocks together,671.3125
+1423-3,1423,16135.1667,16137.8333,21,0.0057,True,0.6074,0.3835,True,7,2,False,several blocks together,672.2986
+1423-4,1423,16135.1667,16137.8333,21,0.0057,True,0.6082,-1.5236,True,7,2,False,several blocks together,672.2986
+1424-1,1424,16135.1667,16146.0,58,0.0143,True,0.593,2.5063,True,7,2,False,several blocks together,672.2986
+1424-4,1424,16135.1667,16146.0,58,0.0143,True,0.5996,-0.0382,True,7,2,False,several blocks together,672.2986
+1423-2,1423,16135.1667,16137.8333,21,0.0057,True,0.6351,-0.6559,True,7,2,False,several blocks together,672.2986
+1423-1,1423,16135.1667,16137.8333,21,0.0057,True,0.6089,-1.0097,True,7,2,False,several blocks together,672.2986
+1424-2,1424,16135.1667,16146.0,58,0.0143,True,0.5949,-0.7026,True,7,2,False,several blocks together,672.2986
+1425-4,1425,16137.0,16146.0,48,0.0122,False,0.8102,0.2595,True,4,1,False,one block together,672.375
+1425-1,1425,16137.0,16148.8333,58,0.0146,False,0.8118,1.6579,True,4,1,False,one block together,672.375
+1425-3,1425,16137.0,16146.0,48,0.0122,False,0.8088,-0.1145,True,4,1,False,one block together,672.375
+1425-2,1425,16137.0,16146.0,48,0.0122,False,0.811,0.196,True,4,1,False,one block together,672.375
+1420-3,1420,16141.0833,16141.3333,4,0.0008,True,0.6361,0.536,True,1,1,False,"single string, no visible precursor",672.5451
+1426-3,1426,16160.0833,16169.75,69,0.0194,False,,-0.4671,True,8,2,False,several blocks together,673.3368
+1422-3,1422,16160.0833,16169.6667,68,0.0191,False,,0.641,True,8,2,False,several blocks together,673.3368
+1426-4,1426,16160.0833,16788.0,3399,1.1105,False,,-0.7568,True,8,2,True,stayed off after a shared trip,673.3368
+1426-1,1426,16160.0833,16169.75,69,0.0194,False,,-0.3559,True,8,2,False,several blocks together,673.3368
+1422-2,1422,16160.0833,16169.6667,68,0.0191,False,,3.8867,True,8,2,False,several blocks together,673.3368
+1422-1,1422,16160.0833,16169.6667,68,0.0191,False,,-1.436,True,8,2,False,several blocks together,673.3368
+1422-4,1422,16160.0833,16169.6667,68,0.0191,False,,-0.5524,True,8,2,False,several blocks together,673.3368
+1426-2,1426,16160.0833,16169.75,69,0.0194,False,,-0.0731,True,8,2,False,several blocks together,673.3368
+1422-2,1422,16407.1667,16407.9167,10,0.0022,True,0.5973,4.3502,True,1,1,False,"single string, no visible precursor",683.6319
+1420-4,1420,16736.0833,16738.9167,35,0.0107,False,,3.0265,True,7,2,False,several blocks together,697.3368
+1426-2,1426,16736.0833,16738.9167,35,0.0107,False,,-0.3157,True,7,2,False,several blocks together,697.3368
+1420-3,1420,16736.0833,16738.9167,35,0.0107,False,,9.3126,True,7,2,False,several blocks together,697.3368
+1426-1,1426,16736.0833,16738.9167,35,0.0107,False,,3.8131,True,7,2,False,several blocks together,697.3368
+1420-1,1420,16736.0833,16738.9167,35,0.0107,False,,1.7664,True,7,2,False,several blocks together,697.3368
+1426-3,1426,16736.0833,16738.9167,35,0.0107,False,,-0.3824,True,7,2,False,several blocks together,697.3368
+1420-2,1420,16736.0833,16738.9167,35,0.0107,False,,0.8092,True,7,2,False,several blocks together,697.3368
+1426-3,1426,16783.4167,16788.0,33,0.0137,False,0.6496,0.3745,True,7,2,False,several blocks together,699.309
+1427-1,1427,16783.4167,16788.0,33,0.0137,False,0.6483,-0.4251,True,7,2,False,several blocks together,699.309
+1427-3,1427,16783.4167,16788.0,33,0.0137,False,0.6723,1.3862,True,7,2,False,several blocks together,699.309
+1426-1,1426,16783.4167,16788.0,33,0.0137,False,0.6491,1.1689,True,7,2,False,several blocks together,699.309
+1427-2,1427,16783.4167,16788.0,33,0.0137,False,0.633,-0.2227,True,7,2,False,several blocks together,699.309
+1427-4,1427,16783.4167,16788.0,33,0.0137,False,0.6468,0.661,True,7,2,False,several blocks together,699.309
+1426-2,1426,16783.4167,16788.0,33,0.0137,False,0.6349,-0.2264,True,7,2,False,several blocks together,699.309
+1425-4,1425,16807.25,16811.5833,29,0.0147,False,0.7136,2.6674,True,8,2,False,several blocks together,700.3021
+1425-1,1425,16807.25,16811.5833,29,0.0147,False,0.7189,2.1159,True,8,2,False,several blocks together,700.3021
+1427-1,1427,16807.25,16811.5833,29,0.0147,False,0.7167,0.6536,True,8,2,False,several blocks together,700.3021
+1427-2,1427,16807.25,16811.5833,29,0.0147,False,0.716,-1.1174,True,8,2,False,several blocks together,700.3021
+1427-4,1427,16807.25,16811.5833,29,0.0147,False,0.7153,1.1374,True,8,2,False,several blocks together,700.3021
+1425-3,1425,16807.25,16811.5833,29,0.0147,False,0.717,1.6447,True,8,2,False,several blocks together,700.3021
+1425-2,1425,16807.25,16811.5833,29,0.0147,False,0.7157,-0.0591,True,8,2,False,several blocks together,700.3021
+1427-3,1427,16807.25,16811.5833,29,0.0147,False,0.7461,3.367,True,8,2,False,several blocks together,700.3021
+1427-1,1427,16831.4167,16840.0,50,0.025,False,0.5404,0.0,True,8,2,False,several blocks together,701.309
+1421-4,1421,16831.4167,16832.5,13,0.0075,False,0.7626,0.4821,True,8,2,False,several blocks together,701.309
+1427-3,1427,16831.4167,16839.75,47,0.0239,False,0.4674,-2.0945,True,8,2,False,several blocks together,701.309
+1421-1,1421,16831.4167,16832.5,13,0.0075,False,0.7663,0.5,True,8,2,False,several blocks together,701.309
+1421-2,1421,16831.4167,16832.5,13,0.0075,False,0.7622,0.0,True,8,2,False,several blocks together,701.309
+1421-3,1421,16831.4167,16832.5,13,0.0075,False,0.7606,0.1048,True,8,2,False,several blocks together,701.309
+1427-2,1427,16831.4167,16839.75,47,0.0239,False,0.5386,-0.6127,True,8,2,False,several blocks together,701.309
+1427-4,1427,16831.4167,16839.75,47,0.0239,False,0.5359,0.1689,True,8,2,False,several blocks together,701.309
+1420-2,1420,16832.5,16839.8333,36,0.0176,True,0.6968,2.3631,True,4,1,False,one block together,701.3542
+1420-1,1420,16832.5,16839.8333,36,0.0176,True,0.6869,1.79,True,4,1,False,one block together,701.3542
+1420-3,1420,16832.5,16840.0,38,0.0182,True,0.6939,2.1407,True,4,1,False,one block together,701.3542
+1420-4,1420,16832.5,16839.8333,36,0.0176,True,0.6964,1.7625,True,4,1,False,one block together,701.3542
+1427-3,1427,16893.5833,16893.75,3,0.0011,True,0.9345,22.5001,True,1,1,False,"single string, hotter than peers",703.8993
+1427-3,1427,17044.25,17044.5833,5,0.0015,True,0.9331,17.793,True,1,1,False,"single string, hotter than peers",710.1771
+1427-3,1427,17153.25,17153.4167,3,0.0008,True,0.9259,26.4009,True,1,1,False,"single string, hotter than peers",714.7188
+1426-4,1426,17241.3333,17243.5833,26,0.0081,True,0.3934,2.0432,True,4,1,False,one block together,718.3889
+1426-2,1426,17241.3333,17243.5833,26,0.0081,True,0.4056,-0.8009,True,4,1,False,one block together,718.3889
+1426-1,1426,17241.3333,17243.5833,26,0.0081,True,0.4,2.6691,True,4,1,False,one block together,718.3889
+1426-3,1426,17241.3333,17243.5833,26,0.0081,True,0.4061,1.5664,True,4,1,False,one block together,718.3889
+1424-3,1424,17264.3333,17265.0,9,0.0033,True,0.8137,-1.7244,True,4,1,False,one block together,719.3472
+1424-4,1424,17264.3333,17265.0,9,0.0033,True,0.8148,6.5,True,4,1,False,one block together,719.3472
+1424-2,1424,17264.3333,17265.0,9,0.0033,True,0.8076,3.3996,True,4,1,False,one block together,719.3472
+1424-1,1424,17264.3333,17265.0,9,0.0033,True,0.8118,1.5,True,4,1,False,one block together,719.3472
+1420-2,1420,17295.0,17296.0,13,0.0044,True,,1.0791,True,4,1,False,one block together,720.625
+1420-4,1420,17295.0,17296.0,13,0.0044,True,,0.3258,True,4,1,False,one block together,720.625
+1420-3,1420,17295.0,17296.0,13,0.0044,True,,-0.3509,True,4,1,False,one block together,720.625
+1420-1,1420,17295.0,17296.0,13,0.0044,True,0.7451,14.4726,True,4,1,False,one block together,720.625
+1427-2,1427,17314.9167,17315.3333,6,0.0033,False,,1.4353,True,8,2,False,several blocks together,721.4549
+1422-4,1422,17314.9167,17315.3333,6,0.0033,False,,3.8621,True,8,2,False,several blocks together,721.4549
+1422-1,1422,17314.9167,17315.3333,6,0.0033,False,,1.1,True,8,2,False,several blocks together,721.4549
+1427-1,1427,17314.9167,17315.3333,6,0.0033,False,,2.1068,True,8,2,False,several blocks together,721.4549
+1422-3,1422,17314.9167,17315.3333,6,0.0033,False,,7.1372,True,8,2,False,several blocks together,721.4549
+1427-4,1427,17314.9167,17315.3333,6,0.0033,False,,1.6,True,8,2,False,several blocks together,721.4549
+1422-2,1422,17314.9167,17315.3333,6,0.0033,False,,8.9372,True,8,2,False,several blocks together,721.4549
+1427-3,1427,17314.9167,17315.3333,6,0.0033,False,,-0.5805,True,8,2,False,several blocks together,721.4549
+1426-4,1426,17338.0,17339.4167,17,0.0082,False,,5.1434,True,8,2,False,several blocks together,722.4167
+1426-1,1426,17338.0,17339.4167,17,0.0082,False,,-1.0304,True,8,2,False,several blocks together,722.4167
+1426-3,1426,17338.0,17339.4167,17,0.0082,False,,-0.7419,True,8,2,False,several blocks together,722.4167
+1423-3,1423,17338.0,17339.5,18,0.0087,False,,3.5406,True,8,2,False,several blocks together,722.4167
+1423-1,1423,17338.0,17746.9167,1837,0.7347,False,0.7959,-1.3096,True,8,2,True,stayed off after a shared trip,722.4167
+1423-2,1423,17338.0,17339.4167,17,0.0082,False,,5.518,True,8,2,False,several blocks together,722.4167
+1423-4,1423,17338.0,17339.5,18,0.0087,False,,0.3702,True,8,2,False,several blocks together,722.4167
+1426-2,1426,17338.0,17339.4167,17,0.0082,False,,0.2381,True,8,2,False,several blocks together,722.4167
+1422-2,1422,17338.4167,17339.0833,8,0.0038,False,0.6476,7.2306,True,1,1,False,"single string, no visible precursor",722.434
+1422-2,1422,17370.0,17370.1667,3,0.0011,False,,3.1714,True,1,1,False,"single string, no visible precursor",723.75
+1422-2,1422,17380.4167,17380.9167,7,0.0014,True,0.4965,2.194,True,1,1,False,"single string, no visible precursor",724.184
+1427-3,1427,17480.5,17480.8333,5,0.001,True,0.9344,18.1177,True,1,1,False,"single string, hotter than peers",728.3542
+1427-3,1427,17596.0833,17596.25,3,0.0011,True,0.9343,22.8782,True,1,1,False,"single string, hotter than peers",733.1701
+1420-3,1420,17746.0,17746.9167,12,0.0044,True,,0.1705,True,12,3,False,several blocks together,739.4167
+1421-2,1421,17746.0,17746.9167,12,0.0044,True,0.8116,3.1,True,12,3,False,several blocks together,739.4167
+1420-1,1420,17746.0,17746.9167,12,0.0044,True,,0.6323,True,12,3,False,several blocks together,739.4167
+1422-4,1422,17746.0,17746.9167,12,0.0044,True,0.8183,1.3,True,12,3,False,several blocks together,739.4167
+1421-3,1421,17746.0,17746.9167,12,0.0044,True,,1.8851,True,12,3,False,several blocks together,739.4167
+1421-4,1421,17746.0,17746.9167,12,0.0044,True,,0.3698,True,12,3,False,several blocks together,739.4167
+1420-4,1420,17746.0,17746.9167,12,0.0044,True,,1.9363,True,12,3,False,several blocks together,739.4167
+1422-1,1422,17746.0,17746.9167,12,0.0044,True,,1.7045,True,12,3,False,several blocks together,739.4167
+1422-2,1422,17746.0,17746.9167,12,0.0044,True,,2.3,True,12,3,False,several blocks together,739.4167
+1422-3,1422,17746.0,17746.9167,12,0.0044,True,,1.3447,True,12,3,False,several blocks together,739.4167
+1421-1,1421,17746.0,17746.9167,12,0.0044,True,,-0.0038,True,12,3,False,several blocks together,739.4167
+1420-2,1420,17746.0,17746.9167,12,0.0044,True,,-1.5723,True,12,3,False,several blocks together,739.4167
+1423-3,1423,17767.1667,17770.4167,40,0.0128,True,0.5485,3.1376,True,12,3,False,several blocks together,740.2986
+1424-3,1424,17767.1667,17770.4167,40,0.0128,True,0.5473,-0.8665,True,12,3,False,several blocks together,740.2986
+1423-2,1423,17767.1667,17770.4167,40,0.0128,True,0.5443,-0.3629,True,12,3,False,several blocks together,740.2986
+1425-2,1425,17767.1667,17770.4167,40,0.0128,True,0.5454,0.7627,True,12,3,False,several blocks together,740.2986
+1423-4,1423,17767.1667,17770.4167,40,0.0128,True,0.5484,-0.9767,True,12,3,False,several blocks together,740.2986
+1423-1,1423,17767.1667,17770.4167,40,0.0128,True,0.5141,2.0964,True,12,3,False,several blocks together,740.2986
+1425-1,1425,17767.1667,17770.4167,40,0.0128,True,0.5524,5.1163,True,12,3,False,several blocks together,740.2986
+1424-4,1424,17767.1667,17770.4167,40,0.0128,True,0.552,7.5745,True,12,3,False,several blocks together,740.2986
+1425-4,1425,17767.1667,17770.4167,40,0.0128,True,0.5505,1.2886,True,12,3,False,several blocks together,740.2986
+1425-3,1425,17767.1667,17770.4167,40,0.0128,True,0.5485,0.5999,True,12,3,False,several blocks together,740.2986
+1424-2,1424,17767.1667,17770.4167,40,0.0128,True,0.549,3.6945,True,12,3,False,several blocks together,740.2986
+1424-1,1424,17767.1667,17770.4167,40,0.0128,True,0.544,7.1749,True,12,3,False,several blocks together,740.2986
+1427-3,1427,17770.1667,17774.75,34,0.0077,True,0.9343,22.3187,True,1,1,False,"single string, hotter than peers",740.4236
+1426-1,1426,17772.0833,17774.75,30,0.0061,False,0.9883,-0.2757,True,9,3,False,several blocks together,740.5035
+1426-4,1426,17772.0833,17774.75,30,0.0061,False,0.9406,5.7797,True,9,3,False,several blocks together,740.5035
+1427-4,1427,17772.0833,17774.75,30,0.0061,False,0.9797,1.543,True,9,3,False,several blocks together,740.5035
+1428-1,1428,17772.0833,17774.75,30,0.0061,False,0.9785,0.0207,True,9,3,False,several blocks together,740.5035
+1428-2,1428,17772.0833,17774.75,30,0.0061,False,0.9833,1.2969,True,9,3,False,several blocks together,740.5035
+1426-2,1426,17772.0833,17774.75,30,0.0061,False,0.9866,0.2312,True,9,3,False,several blocks together,740.5035
+1427-1,1427,17772.0833,17773.75,18,0.0039,False,0.9846,3.0787,True,9,3,False,several blocks together,740.5035
+1426-3,1426,17772.0833,17773.1667,11,0.0026,False,0.9719,0.4782,True,9,3,False,several blocks together,740.5035
+1427-2,1427,17772.0833,17774.75,30,0.0061,False,0.984,-0.0612,True,9,3,False,several blocks together,740.5035
+1426-3,1426,17773.3333,17774.75,18,0.0034,True,,-1.7232,True,1,1,False,"single string, no visible precursor",740.5556
+1427-1,1427,17774.0,17774.1667,3,0.0006,True,,0.2,True,1,1,False,"single string, no visible precursor",740.5833
+1427-1,1427,17774.5,17774.75,4,0.0007,True,,-1.1774,True,1,1,False,"single string, no visible precursor",740.6042
+1423-2,1423,17794.9167,17795.5833,9,0.003,True,,0.8329,True,12,3,False,several blocks together,741.4549
+1423-4,1423,17794.9167,17795.5833,9,0.003,True,,-0.1211,True,12,3,False,several blocks together,741.4549
+1424-1,1424,17794.9167,17796.5833,19,0.0058,True,,5.8979,True,12,3,False,several blocks together,741.4549
+1423-3,1423,17794.9167,17795.5833,9,0.003,True,,1.3729,True,12,3,False,several blocks together,741.4549
+1420-2,1420,17794.9167,17795.5833,9,0.003,True,,0.3306,True,12,3,False,several blocks together,741.4549
+1423-1,1423,17794.9167,17795.5833,9,0.003,True,,1.2727,True,12,3,False,several blocks together,741.4549
+1424-4,1424,17794.9167,17796.5833,19,0.0058,True,,6.0979,True,12,3,False,several blocks together,741.4549
+1424-2,1424,17794.9167,17796.9167,23,0.007,True,,2.1979,True,12,3,False,several blocks together,741.4549
+1424-3,1424,17794.9167,17796.5833,19,0.0058,True,,-1.0008,True,12,3,False,several blocks together,741.4549
+1420-1,1420,17794.9167,17795.5833,9,0.003,True,,-0.3759,True,12,3,False,several blocks together,741.4549
+1420-3,1420,17794.9167,17795.5833,9,0.003,True,,-3.4286,True,12,3,False,several blocks together,741.4549
+1420-4,1420,17794.9167,17795.5833,9,0.003,True,,-2.3895,True,12,3,False,several blocks together,741.4549
+1427-3,1427,17795.5,17795.8333,5,0.0014,True,0.9348,17.7496,True,1,1,False,"single string, hotter than peers",741.4792
+1425-1,1425,17796.0833,17796.5833,7,0.0022,False,,0.175,True,6,2,False,several blocks together,741.5035
+1425-3,1425,17796.0833,17796.5833,7,0.0022,False,,2.5877,True,6,2,False,several blocks together,741.5035
+1425-2,1425,17796.0833,17796.5833,7,0.0022,False,,3.5702,True,6,2,False,several blocks together,741.5035
+1428-2,1428,17796.0833,17798.5,27,0.0076,False,,-3.8598,True,6,2,True,stayed off after a shared trip,741.5035
+1428-1,1428,17796.0833,17798.5,27,0.0076,False,,-1.0174,True,6,2,True,stayed off after a shared trip,741.5035
+1425-4,1425,17796.0833,17796.5833,7,0.0022,False,,3.587,True,6,2,False,several blocks together,741.5035
+1422-1,1422,17796.75,17798.5,19,0.0051,False,0.8952,-2.0019,True,4,1,False,one block together,741.5312
+1422-4,1422,17796.75,17798.5,19,0.0051,False,0.8914,2.3062,True,4,1,False,one block together,741.5312
+1422-2,1422,17796.75,17798.5,19,0.0051,False,0.8935,4.2693,True,4,1,False,one block together,741.5312
+1422-3,1422,17796.75,17798.5,19,0.0051,False,0.892,3.169,True,4,1,False,one block together,741.5312
+1427-2,1427,18158.0833,18445.9167,1870,0.5065,False,,-0.836,True,4,1,False,one block together,756.5868
+1427-4,1427,18158.0833,18445.9167,1870,0.5065,False,,1.5554,True,4,1,False,one block together,756.5868
+1427-3,1427,18158.0833,18445.9167,1870,0.5065,False,,0.5739,True,4,1,False,one block together,756.5868
+1427-1,1427,18158.0833,18445.9167,1870,0.5065,False,,2.1537,True,4,1,False,one block together,756.5868
+1422-1,1422,18439.25,18445.9167,47,0.0155,False,0.9714,1.8573,True,8,2,False,several blocks together,768.3021
+1421-4,1421,18439.25,18439.75,7,0.0013,False,0.9724,3.7044,True,8,2,False,several blocks together,768.3021
+1422-2,1422,18439.25,18445.9167,47,0.0155,False,0.9707,-0.4334,True,8,2,False,several blocks together,768.3021
+1422-4,1422,18439.25,18445.9167,47,0.0155,False,0.9718,2.9188,True,8,2,False,several blocks together,768.3021
+1422-3,1422,18439.25,18445.9167,47,0.0155,False,0.9761,2.5779,True,8,2,False,several blocks together,768.3021
+1421-1,1421,18439.25,18439.75,7,0.0013,False,0.9736,1.8625,True,8,2,False,several blocks together,768.3021
+1421-2,1421,18439.25,18439.75,7,0.0013,False,0.9648,4.4962,True,8,2,False,several blocks together,768.3021
+1421-3,1421,18439.25,18439.75,7,0.0013,False,0.9693,4.2318,True,8,2,False,several blocks together,768.3021
+1425-1,1425,18442.0,18445.9167,40,0.0142,False,,1.8044,True,4,1,False,one block together,768.4167
+1425-4,1425,18442.0,18445.9167,40,0.0142,False,,4.5419,True,4,1,False,one block together,768.4167
+1425-2,1425,18442.0,18445.9167,40,0.0142,False,,1.4223,True,4,1,False,one block together,768.4167
+1425-3,1425,18442.0,18445.9167,40,0.0142,False,,1.7625,True,4,1,False,one block together,768.4167
+1426-4,1426,18465.1667,18470.75,10,0.0047,True,,0.7135,True,10,3,False,several blocks together,769.3819
+1426-3,1426,18465.1667,18470.75,10,0.0047,True,,17.0897,True,10,3,False,several blocks together,769.3819
+1424-3,1424,18465.1667,18470.75,10,0.0047,True,,-0.9157,True,10,3,False,several blocks together,769.3819
+1426-1,1426,18465.1667,18470.75,10,0.0047,True,,3.1472,True,10,3,False,several blocks together,769.3819
+1426-2,1426,18465.1667,18470.75,10,0.0047,True,,2.8521,True,10,3,False,several blocks together,769.3819
+1428-1,1428,18465.1667,18470.75,10,0.0047,True,,1.9471,True,10,3,False,several blocks together,769.3819
+1424-4,1424,18465.1667,18997.9167,2276,0.9621,True,,18.0597,True,10,3,True,stayed off after a shared trip,769.3819
+1424-2,1424,18465.1667,18470.75,10,0.0047,True,,3.0086,True,10,3,False,several blocks together,769.3819
+1428-2,1428,18465.1667,18470.75,10,0.0047,True,,0.7069,True,10,3,False,several blocks together,769.3819
+1424-1,1424,18465.1667,18470.75,10,0.0047,True,,8.3092,True,10,3,False,several blocks together,769.3819
+1426-1,1426,18489.9167,18496.0,34,0.0155,True,,-1.0752,True,15,4,False,several blocks together,770.4132
+1427-1,1427,18489.9167,18496.0,34,0.0155,True,,3.4354,True,15,4,False,several blocks together,770.4132
+1426-4,1426,18489.9167,18496.0,34,0.0155,True,,0.3397,True,15,4,False,several blocks together,770.4132
+1425-4,1425,18489.9167,18496.0,34,0.0155,True,,1.7135,True,15,4,False,several blocks together,770.4132
+1427-2,1427,18489.9167,18496.0,34,0.0155,True,,3.1,True,15,4,False,several blocks together,770.4132
+1426-3,1426,18489.9167,18496.0,34,0.0155,True,,1.3287,True,15,4,False,several blocks together,770.4132
+1425-2,1425,18489.9167,18496.0,34,0.0155,True,,0.9354,True,15,4,False,several blocks together,770.4132
+1424-3,1424,18489.9167,18496.0,34,0.0155,True,,-2.7027,True,15,4,False,several blocks together,770.4132
+1427-4,1427,18489.9167,18496.0,34,0.0155,True,,3.3352,True,15,4,False,several blocks together,770.4132
+1426-2,1426,18489.9167,18496.0,34,0.0155,True,,1.9354,True,15,4,False,several blocks together,770.4132
+1425-1,1425,18489.9167,18496.0,34,0.0155,True,,0.5215,True,15,4,False,several blocks together,770.4132
+1425-3,1425,18489.9167,18496.0,34,0.0155,True,,0.9354,True,15,4,False,several blocks together,770.4132
+1424-2,1424,18489.9167,18496.0,34,0.0155,True,,2.1473,True,15,4,False,several blocks together,770.4132
+1424-1,1424,18489.9167,18496.0,34,0.0155,True,,4.7354,True,15,4,False,several blocks together,770.4132
+1427-3,1427,18489.9167,18496.0,34,0.0155,True,,5.2339,True,15,4,False,several blocks together,770.4132
+1424-3,1424,18514.0,18515.9167,24,0.0073,False,,-6.4452,True,7,2,False,several blocks together,771.4167
+1421-4,1421,18514.0,18515.9167,24,0.0073,False,,4.8249,True,7,2,False,several blocks together,771.4167
+1424-2,1424,18514.0,18515.9167,24,0.0073,False,,5.3249,True,7,2,False,several blocks together,771.4167
+1424-1,1424,18514.0,18515.9167,24,0.0073,False,,9.6437,True,7,2,False,several blocks together,771.4167
+1421-2,1421,18514.0,18515.9167,24,0.0073,False,0.5861,-1.311,True,7,2,False,several blocks together,771.4167
+1421-3,1421,18514.0,18515.9167,24,0.0073,False,,5.2318,True,7,2,False,several blocks together,771.4167
+1421-1,1421,18514.0,18515.9167,24,0.0073,False,,-3.145,True,7,2,False,several blocks together,771.4167
+1426-2,1426,18926.0,18927.0833,14,0.0043,False,,3.4482,True,7,2,False,several blocks together,788.5833
+1426-3,1426,18926.0,18927.0833,14,0.0043,False,,-2.2365,True,7,2,False,several blocks together,788.5833
+1424-3,1424,18926.0,18927.0833,14,0.0043,False,,10.3,True,7,2,False,several blocks together,788.5833
+1426-1,1426,18926.0,18927.0833,14,0.0043,False,,-1.0262,True,7,2,False,several blocks together,788.5833
+1426-4,1426,18926.0,18927.0833,14,0.0043,False,,-1.6722,True,7,2,False,several blocks together,788.5833
+1424-1,1424,18926.0,18927.0833,14,0.0043,False,,6.8,True,7,2,False,several blocks together,788.5833
+1424-2,1424,18926.0,18927.0833,14,0.0043,False,,-0.5697,True,7,2,False,several blocks together,788.5833
+1422-3,1422,18942.9167,18950.0833,37,0.0166,True,,-2.0191,True,8,2,False,several blocks together,789.2882
+1423-4,1423,18942.9167,18950.0833,37,0.0166,True,,-4.8332,True,8,2,False,several blocks together,789.2882
+1423-2,1423,18942.9167,18950.0833,37,0.0166,True,,6.5611,True,8,2,False,several blocks together,789.2882
+1422-1,1422,18942.9167,18950.0833,37,0.0166,True,,-1.296,True,8,2,False,several blocks together,789.2882
+1422-2,1422,18942.9167,18951.0833,39,0.017,True,,5.7,True,8,2,False,several blocks together,789.2882
+1423-1,1423,18942.9167,18950.0833,37,0.0166,True,,2.7098,True,8,2,False,several blocks together,789.2882
+1422-4,1422,18942.9167,18950.0833,37,0.0166,True,,0.9646,True,8,2,False,several blocks together,789.2882
+1423-3,1423,18942.9167,18950.0833,37,0.0166,True,,6.4866,True,8,2,False,several blocks together,789.2882
+1422-4,1422,18966.9167,18969.8333,36,0.0201,True,,1.8887,True,8,2,False,several blocks together,790.2882
+1422-2,1422,18966.9167,18969.8333,36,0.0201,True,,4.4969,True,8,2,False,several blocks together,790.2882
+1422-1,1422,18966.9167,18969.8333,36,0.0201,True,,0.1929,True,8,2,False,several blocks together,790.2882
+1426-3,1426,18966.9167,18969.8333,36,0.0201,True,,0.4833,True,8,2,False,several blocks together,790.2882
+1426-4,1426,18966.9167,18969.8333,36,0.0201,True,,-0.0361,True,8,2,False,several blocks together,790.2882
+1426-2,1426,18966.9167,18969.8333,36,0.0201,True,,-5.5523,True,8,2,False,several blocks together,790.2882
+1426-1,1426,18966.9167,18969.8333,36,0.0201,True,,0.2159,True,8,2,False,several blocks together,790.2882
+1422-3,1422,18966.9167,18969.8333,36,0.0201,True,,-0.5315,True,8,2,False,several blocks together,790.2882
+1424-2,1424,18990.5833,18997.9167,26,0.0074,False,0.6371,0.2455,True,3,1,False,one block together,791.2743
+1424-1,1424,18990.5833,18997.9167,26,0.0074,False,0.3093,2.9283,True,3,1,False,one block together,791.2743
+1424-3,1424,18990.5833,18997.9167,26,0.0074,False,0.5138,12.9283,True,3,1,False,one block together,791.2743
+1424-1,1424,19015.25,19015.4167,3,0.0012,True,0.2535,6.9544,True,1,1,False,"single string, no visible precursor",792.3021
+1424-4,1424,19015.9167,19016.4167,7,0.0015,True,0.3951,11.2751,True,5,2,False,several blocks together,792.3299
+1426-1,1426,19016.0833,19016.75,9,0.0016,True,0.7339,-0.6379,True,5,2,False,several blocks together,792.3368
+1426-2,1426,19016.0833,19016.75,9,0.0016,True,0.7967,1.1455,True,5,2,False,several blocks together,792.3368
+1426-4,1426,19016.0833,19016.75,9,0.0016,True,0.7993,-0.5548,True,5,2,False,several blocks together,792.3368
+1426-3,1426,19016.0833,19016.75,9,0.0016,True,0.7996,0.067,True,5,2,False,several blocks together,792.3368
+1424-4,1424,19016.5833,19024.25,30,0.0075,True,0.3972,9.7751,True,1,1,False,"single string, hotter than peers",792.3576
+1423-3,1423,19088.9167,19089.1667,4,0.0026,True,0.4916,16.0781,True,1,1,False,"single string, hotter than peers",795.3715
+1421-3,1421,19423.25,19428.0,22,0.0128,True,0.511,11.0236,True,12,3,False,several blocks together,809.3021
+1424-3,1424,19423.25,19424.9167,21,0.0126,True,0.159,8.4745,True,12,3,False,several blocks together,809.3021
+1420-1,1420,19423.25,19424.9167,21,0.0126,True,0.4986,-0.3967,True,12,3,False,several blocks together,809.3021
+1420-3,1420,19423.25,19428.0,22,0.0128,True,0.5008,-0.559,True,12,3,False,several blocks together,809.3021
+1421-2,1421,19423.25,19428.0,22,0.0128,True,0.5081,3.4887,True,12,3,False,several blocks together,809.3021
+1420-2,1420,19423.25,19428.0,22,0.0128,True,0.4974,3.303,True,12,3,False,several blocks together,809.3021
+1421-4,1421,19423.25,19428.0,22,0.0128,True,0.5086,5.5203,True,12,3,False,several blocks together,809.3021
+1424-1,1424,19423.25,19424.9167,21,0.0126,True,0.1333,3.301,True,12,3,False,several blocks together,809.3021
+1421-1,1421,19423.25,19428.0,22,0.0128,True,0.5045,0.4216,True,12,3,False,several blocks together,809.3021
+1420-4,1420,19423.25,19428.1667,24,0.0133,True,0.504,2.7076,True,12,3,False,several blocks together,809.3021
+1424-4,1424,19423.3333,19424.9167,20,0.012,True,0.1507,3.4109,True,12,3,False,several blocks together,809.3056
+1424-2,1424,19423.3333,19424.9167,20,0.012,True,0.5133,0.7382,True,12,3,False,several blocks together,809.3056
+1427-1,1427,19428.3333,19429.8333,16,0.0072,False,0.9037,5.6552,True,9,3,False,several blocks together,809.5139
+1428-1,1428,19428.3333,19429.8333,16,0.0072,False,0.9029,-0.4437,True,9,3,False,several blocks together,809.5139
+1427-4,1427,19428.3333,19429.8333,16,0.0072,False,0.8932,3.9205,True,9,3,False,several blocks together,809.5139
+1425-4,1425,19428.3333,19429.8333,16,0.0072,False,0.9001,-0.5,True,9,3,False,several blocks together,809.5139
+1425-3,1425,19428.3333,19429.8333,16,0.0072,False,0.8903,-0.8631,True,9,3,False,several blocks together,809.5139
+1425-2,1425,19428.3333,19429.8333,16,0.0072,False,0.9063,-0.8939,True,9,3,False,several blocks together,809.5139
+1427-2,1427,19428.3333,19429.8333,16,0.0072,False,0.901,-1.3157,True,9,3,False,several blocks together,809.5139
+1427-3,1427,19428.3333,19429.8333,16,0.0072,False,0.9028,-0.5,True,9,3,False,several blocks together,809.5139
+1425-1,1425,19428.3333,19448.0,112,0.0431,False,0.8761,-0.6267,True,9,3,True,stayed off after a shared trip,809.5139
+1425-4,1425,19446.8333,19448.0,15,0.0068,True,0.7054,1.5412,True,7,2,False,several blocks together,810.2847
+1425-3,1425,19446.8333,19448.0,15,0.0068,True,0.7073,0.2174,True,7,2,False,several blocks together,810.2847
+1425-2,1425,19446.8333,19448.0,15,0.0068,True,0.7076,-0.5,True,7,2,False,several blocks together,810.2847
+1427-1,1427,19446.8333,19448.0,15,0.0068,True,0.7084,3.2617,True,7,2,False,several blocks together,810.2847
+1427-3,1427,19446.9167,19448.0,14,0.0064,True,0.7117,0.7063,True,7,2,False,several blocks together,810.2882
+1427-4,1427,19446.9167,19448.0,14,0.0064,True,0.7102,0.2294,True,7,2,False,several blocks together,810.2882
+1427-2,1427,19446.9167,19448.0,14,0.0064,True,0.7139,0.685,True,7,2,False,several blocks together,810.2882
+1427-4,1427,19458.9167,19471.0,82,0.0362,False,0.7109,3.8397,True,1,1,False,"single string, no visible precursor",810.7882
+1421-1,1421,19459.3333,19496.1667,199,0.0845,False,0.2693,14.7598,True,1,1,False,"single string, hotter than peers",810.8056
+1425-1,1425,19468.4167,21136.0833,6860,3.0568,True,0.4268,0.9291,True,1,1,False,"single string, no visible precursor",811.184
+1427-1,1427,19470.25,19471.0,9,0.0049,True,0.7246,3.8555,True,11,3,False,several blocks together,811.2604
+1426-4,1426,19470.25,19471.0,9,0.0049,True,0.7373,6.3302,True,11,3,False,several blocks together,811.2604
+1427-2,1427,19470.25,19471.0,9,0.0049,True,0.7259,1.119,True,11,3,False,several blocks together,811.2604
+1426-2,1426,19470.25,19471.0,9,0.0049,True,0.7377,0.7971,True,11,3,False,several blocks together,811.2604
+1423-3,1423,19470.25,19471.0,9,0.0049,True,0.2539,0.64,True,11,3,False,several blocks together,811.2604
+1426-1,1426,19470.25,19471.0,9,0.0049,True,0.7278,0.7456,True,11,3,False,several blocks together,811.2604
+1427-3,1427,19470.25,19471.0,9,0.0049,True,0.7234,0.8005,True,11,3,False,several blocks together,811.2604
+1426-3,1426,19470.25,19471.0,9,0.0049,True,0.7336,1.1469,True,11,3,False,several blocks together,811.2604
+1423-2,1423,19470.3333,19471.0,8,0.0044,True,0.7528,0.9211,True,11,3,False,several blocks together,811.2639
+1423-1,1423,19470.3333,19471.0,8,0.0044,True,0.7527,0.4779,True,11,3,False,several blocks together,811.2639
+1423-4,1423,19470.3333,19471.0,8,0.0044,True,0.7533,0.8658,True,11,3,False,several blocks together,811.2639
+1428-2,1428,19478.25,19499.5,147,0.0645,False,,-0.4132,True,1,1,False,"single string, no visible precursor",811.5938
+1428-1,1428,19495.0,19499.5,40,0.0235,True,,4.2215,True,4,2,False,several blocks together,812.2917
+1425-2,1425,19495.0,19499.5,40,0.0235,True,,-4.8611,True,4,2,False,several blocks together,812.2917
+1425-4,1425,19495.0,19499.5,40,0.0235,True,,14.6167,True,4,2,False,several blocks together,812.2917
+1425-3,1425,19495.0,19499.5,40,0.0235,True,,-2.6165,True,4,2,False,several blocks together,812.2917
+1425-4,1425,19507.4167,19508.0,8,0.0045,False,0.0406,6.6175,False,1,1,False,"single string, near SOC limit",812.809
+1421-1,1421,19518.4167,19521.1667,32,0.015,False,0.5443,-1.1263,True,12,3,False,several blocks together,813.2674
+1423-3,1423,19518.4167,19528.0833,62,0.027,False,0.1384,-4.1451,True,12,3,False,several blocks together,813.2674
+1421-4,1421,19518.4167,19521.1667,32,0.015,False,0.5628,4.0166,True,12,3,False,several blocks together,813.2674
+1421-2,1421,19518.4167,19521.1667,32,0.015,False,0.5683,2.7633,True,12,3,False,several blocks together,813.2674
+1421-3,1421,19518.4167,19521.1667,32,0.015,False,0.5668,7.0781,True,12,3,False,several blocks together,813.2674
+1422-4,1422,19518.5,19528.0833,61,0.0267,False,0.5533,-0.563,True,12,3,False,several blocks together,813.2708
+1423-4,1423,19518.5,19528.0833,61,0.0267,False,0.5636,0.5808,True,12,3,False,several blocks together,813.2708
+1423-1,1423,19518.5,19528.0833,61,0.0267,False,0.5568,0.3727,True,12,3,False,several blocks together,813.2708
+1422-3,1422,19518.5,19528.0833,61,0.0267,False,0.5639,2.0085,True,12,3,False,several blocks together,813.2708
+1423-2,1423,19518.5,19528.0833,61,0.0267,False,0.5653,-1.0965,True,12,3,False,several blocks together,813.2708
+1422-2,1422,19518.5,19528.0833,61,0.0267,False,0.5501,-1.863,True,12,3,False,several blocks together,813.2708
+1422-1,1422,19518.5,19528.0833,61,0.0267,False,0.5596,3.7655,True,12,3,False,several blocks together,813.2708
+1424-1,1424,19525.6667,19528.0833,30,0.012,False,,3.7563,True,4,1,False,one block together,813.5694
+1424-3,1424,19525.6667,19528.0833,30,0.012,False,,-3.5,True,4,1,False,one block together,813.5694
+1424-4,1424,19525.6667,20266.8333,2972,1.3244,False,,3.5898,True,4,1,True,stayed off after a shared trip,813.5694
+1424-2,1424,19525.6667,19528.0833,30,0.012,False,,0.0897,True,4,1,False,one block together,813.5694
+1421-3,1421,19525.9167,19526.1667,4,0.0011,False,0.5529,9.2,True,1,1,False,"single string, hotter than peers",813.5799
+1421-3,1421,19527.0833,19528.0833,13,0.0072,True,0.5238,5.8563,True,1,1,False,"single string, no visible precursor",813.6285
+1422-4,1422,19830.0833,19830.3333,4,0.0007,True,0.7619,-0.2933,True,1,1,False,"single string, no visible precursor",826.2535
+1422-4,1422,19900.25,19900.9167,9,0.0058,True,0.3649,0.5148,True,1,1,False,"single string, no visible precursor",829.1771
+1422-4,1422,19901.5833,19901.75,3,0.0019,True,0.3934,-4.8384,True,1,1,False,"single string, no visible precursor",829.2326
+1422-4,1422,19902.4167,19902.6667,4,0.0009,True,0.5414,-1.1073,True,1,1,False,"single string, no visible precursor",829.2674
+1421-3,1421,20263.0,20266.8333,47,0.0187,True,0.2446,0.9521,True,4,1,False,one block together,844.2917
+1421-1,1421,20263.0,20266.8333,47,0.0187,True,0.2321,-3.1149,True,4,1,False,one block together,844.2917
+1421-2,1421,20263.0,20266.8333,47,0.0187,True,0.2443,2.2396,True,4,1,False,one block together,844.2917
+1421-4,1421,20263.0,20266.8333,47,0.0187,True,0.319,8.903,True,4,1,False,one block together,844.2917
+1421-3,1421,20286.3333,20294.4167,37,0.0161,False,0.3395,-0.3093,True,12,4,False,several blocks together,845.2639
+1421-4,1421,20286.3333,20294.4167,37,0.0161,False,0.3511,8.1126,True,12,4,False,several blocks together,845.2639
+1425-2,1425,20286.3333,20294.4167,37,0.0161,False,0.437,0.0011,True,12,4,False,several blocks together,845.2639
+1421-2,1421,20286.3333,20294.4167,37,0.0161,False,0.342,6.3111,True,12,4,False,several blocks together,845.2639
+1421-1,1421,20286.3333,20294.4167,37,0.0161,False,0.3431,-1.6463,True,12,4,False,several blocks together,845.2639
+1425-4,1425,20286.3333,20294.4167,37,0.0161,False,0.2178,1.6259,True,12,4,False,several blocks together,845.2639
+1428-2,1428,20286.4167,20286.5833,3,0.0006,False,0.4289,-2.1714,True,12,4,False,several blocks together,845.2674
+1427-4,1427,20286.4167,20294.4167,36,0.0159,False,0.4394,-0.5591,True,12,4,False,several blocks together,845.2674
+1427-3,1427,20286.4167,20294.4167,36,0.0159,False,0.4287,-1.884,True,12,4,False,several blocks together,845.2674
+1427-1,1427,20286.4167,20294.4167,36,0.0159,False,0.4462,1.3035,True,12,4,False,several blocks together,845.2674
+1427-2,1427,20286.4167,20294.4167,36,0.0159,False,0.4452,-0.359,True,12,4,False,several blocks together,845.2674
+1425-3,1425,20286.4167,20294.4167,36,0.0159,False,0.4428,-0.1583,True,12,4,False,several blocks together,845.2674
+1426-4,1426,20287.0,20294.4167,31,0.015,True,0.3975,1.9297,True,4,1,False,one block together,845.2917
+1426-1,1426,20287.0,20294.4167,31,0.015,True,0.397,-0.2425,True,4,1,False,one block together,845.2917
+1426-2,1426,20287.0,20294.4167,31,0.015,True,0.4004,3.9297,True,4,1,False,one block together,845.2917
+1426-3,1426,20287.0,20294.4167,31,0.015,True,0.3937,-3.0269,True,4,1,False,one block together,845.2917
+1423-2,1423,20311.0,20314.5,43,0.0244,True,,-0.8,True,10,3,False,several blocks together,846.2917
+1423-4,1423,20311.0,20314.5,43,0.0244,True,,-3.8,True,10,3,False,several blocks together,846.2917
+1420-1,1420,20311.0,20314.5,43,0.0244,True,,-1.8,True,10,3,False,several blocks together,846.2917
+1423-1,1423,20311.0,20314.5,43,0.0244,True,,-0.2515,True,10,3,False,several blocks together,846.2917
+1423-3,1423,20311.0,20314.5,43,0.0244,True,,2.1578,True,10,3,False,several blocks together,846.2917
+1428-1,1428,20311.0,20314.5,43,0.0244,True,,0.4058,True,10,3,False,several blocks together,846.2917
+1420-4,1420,20311.0,20314.5,43,0.0244,True,,-1.5,True,10,3,False,several blocks together,846.2917
+1420-3,1420,20311.0,20314.5,43,0.0244,True,,-3.6765,True,10,3,False,several blocks together,846.2917
+1428-2,1428,20311.0,20314.5,43,0.0244,True,,-2.6701,True,10,3,False,several blocks together,846.2917
+1420-2,1420,20311.0,20314.5,43,0.0244,True,,1.1942,True,10,3,False,several blocks together,846.2917
+1425-4,1425,20311.5833,20312.0,6,0.0034,True,0.0664,2.913,True,1,1,False,"single string, no visible precursor",846.316
+1422-4,1422,20313.0,20313.5,7,0.0044,True,0.5812,2.8689,True,1,1,False,"single string, no visible precursor",846.375
+1423-3,1423,20326.3333,20326.6667,5,0.0008,False,0.0478,3.4051,True,1,1,False,"single string, near SOC limit",846.9306
+1424-4,1424,20358.6667,20361.8333,35,0.0083,False,0.2478,2.6447,True,7,2,False,several blocks together,848.2778
+1425-4,1425,20358.6667,20361.8333,35,0.0083,False,0.3065,0.7026,True,7,2,False,several blocks together,848.2778
+1424-3,1424,20358.6667,20361.8333,35,0.0083,False,0.7964,-2.4329,True,7,2,False,several blocks together,848.2778
+1424-1,1424,20358.6667,20361.8333,35,0.0083,False,0.3631,0.9874,True,7,2,False,several blocks together,848.2778
+1425-2,1425,20358.6667,20361.8333,35,0.0083,False,0.8193,5.2874,True,7,2,False,several blocks together,848.2778
+1424-2,1424,20358.6667,20361.8333,35,0.0083,False,0.7946,-2.2567,True,7,2,False,several blocks together,848.2778
+1425-3,1425,20358.6667,20361.8333,35,0.0083,False,0.8207,4.3427,True,7,2,False,several blocks together,848.2778
+1422-2,1422,20392.6667,20393.75,14,0.0071,False,0.6763,2.5037,True,1,1,False,"single string, no visible precursor",849.6944
+1422-2,1422,20394.6667,20395.0,5,0.0024,False,0.464,-0.3282,True,1,1,False,"single string, no visible precursor",849.7778
+1422-2,1422,20403.5833,20404.6667,14,0.009,True,0.5468,3.2325,True,1,1,False,"single string, no visible precursor",850.1493
+1422-2,1422,20424.3333,20425.0,9,0.0051,False,0.472,3.9849,True,1,1,False,"single string, no visible precursor",851.0139
+1422-2,1422,20431.1667,20432.25,14,0.0073,True,0.6272,1.6805,True,1,1,False,"single string, no visible precursor",851.2986
+1421-4,1421,20432.0833,20432.4167,5,0.0012,True,0.2997,-4.5548,True,1,1,False,"single string, no visible precursor",851.3368
+1422-2,1422,20439.0833,20439.5833,7,0.0018,False,,4.5664,True,1,1,False,"single string, no visible precursor",851.6285
+1422-2,1422,20441.75,20442.0,4,0.0023,False,0.5199,5.8918,True,1,1,False,"single string, no visible precursor",851.7396
+1422-2,1422,20442.5833,20443.5833,13,0.0075,False,0.4015,4.8807,True,1,1,False,"single string, no visible precursor",851.7743
+1425-4,1425,20443.25,20443.5833,5,0.0029,False,0.0551,3.5067,True,1,1,False,"single string, no visible precursor",851.8021
+1422-2,1422,20450.4167,20451.5,14,0.0069,True,0.2949,3.3581,True,1,1,False,"single string, no visible precursor",852.1007
+1422-2,1422,20452.75,20453.8333,14,0.0077,True,0.5665,0.8656,True,1,1,False,"single string, no visible precursor",852.1979
+1422-2,1422,20456.5833,20457.0,6,0.0025,True,0.5283,4.4813,True,1,1,False,"single string, no visible precursor",852.3576
+1422-2,1422,20465.6667,20469.9167,21,0.009,False,0.1862,4.4502,True,1,1,False,"single string, no visible precursor",852.7361
+1422-2,1422,20476.0,20477.0833,14,0.0085,True,0.2728,2.7972,True,1,1,False,"single string, no visible precursor",853.1667
+1421-4,1421,20480.4167,20480.6667,4,0.0021,True,0.8444,4.0925,False,1,1,False,"single string, no visible precursor",853.3507
+1422-2,1422,20489.3333,20494.1667,16,0.0079,True,0.6995,4.9804,True,1,1,False,"single string, no visible precursor",853.7222
+1422-2,1422,20495.5,20500.3333,13,0.0066,False,0.3924,0.6582,True,1,1,False,"single string, no visible precursor",853.9792
+1422-2,1422,20503.75,20504.8333,14,0.0083,True,0.5087,1.1446,True,1,1,False,"single string, no visible precursor",854.3229
+1422-2,1422,20512.75,20513.5,10,0.0051,False,,3.7405,True,1,1,False,"single string, no visible precursor",854.6979
+1422-2,1422,20517.0833,20517.8333,10,0.0025,False,0.3143,1.8986,True,1,1,False,"single string, no visible precursor",854.8785
+1422-2,1422,20520.6667,20521.0,5,0.0019,False,0.3412,2.7842,True,1,1,False,"single string, no visible precursor",855.0278
+1422-2,1422,20525.25,20526.3333,12,0.0061,True,0.6009,0.1286,True,1,1,False,"single string, no visible precursor",855.2188
+1422-2,1422,20528.5833,20529.0,6,0.0027,True,0.5961,1.4005,True,2,2,False,several blocks together,855.3576
+1424-4,1424,20528.75,21136.0833,2594,1.1641,True,0.6544,10.894,True,2,2,False,several blocks together,855.3646
+1422-2,1422,20540.5833,20541.0,6,0.0026,False,0.2706,4.4582,True,1,1,False,"single string, no visible precursor",855.8576
+1422-2,1422,20552.75,20553.8333,14,0.0077,True,0.5636,3.2399,True,1,1,False,"single string, no visible precursor",856.3646
+1422-4,1422,20553.4167,20553.5833,3,0.0017,True,0.6662,2.9608,True,1,1,False,"single string, no visible precursor",856.3924
+1422-2,1422,20561.9167,20567.75,23,0.0083,False,0.332,3.813,True,1,1,False,"single string, no visible precursor",856.7465
+1422-2,1422,20573.0833,20574.0,12,0.0058,True,0.5767,3.0167,True,1,1,False,"single string, no visible precursor",857.2118
+1422-2,1422,20584.9167,20586.0,14,0.0044,False,0.3369,3.6164,True,1,1,False,"single string, no visible precursor",857.7049
+1422-2,1422,20596.75,20597.8333,14,0.0076,True,0.4955,3.3086,True,1,1,False,"single string, no visible precursor",858.1979
+1422-2,1422,20600.3333,20601.0,9,0.0043,True,0.5167,0.9463,True,1,1,False,"single string, no visible precursor",858.3472
+1422-2,1422,20616.75,20617.8333,13,0.0059,True,0.2775,2.576,True,1,1,False,"single string, no visible precursor",859.0312
+1422-2,1422,20621.3333,20622.4167,13,0.0049,True,0.5722,0.5035,True,1,1,False,"single string, no visible precursor",859.2222
+1422-2,1422,20624.6667,20643.4167,12,0.005,True,0.6544,4.9232,True,1,1,False,"single string, no visible precursor",859.3611
+1422-2,1422,20644.5,20645.5833,14,0.0048,True,0.5215,1.0286,True,1,1,False,"single string, no visible precursor",860.1875
+1422-2,1422,20648.5833,20648.9167,5,0.0012,True,0.6241,2.5746,True,1,1,False,"single string, no visible precursor",860.3576
+1422-2,1422,20668.8333,20669.8333,13,0.007,True,0.4047,3.4683,True,1,1,False,"single string, no visible precursor",861.2014
+1422-2,1422,20671.6667,20672.75,14,0.0066,True,0.3982,-1.94,True,1,1,False,"single string, no visible precursor",861.3194
+1422-2,1422,20681.0833,20681.8333,10,0.0025,False,,1.4705,True,1,1,False,"single string, no visible precursor",861.7118
+1422-2,1422,20687.6667,20688.0,5,0.0022,True,0.2707,2.4217,True,1,1,False,"single string, no visible precursor",861.9861
+1422-2,1422,20691.4167,20692.5,14,0.0077,True,0.2831,10.7337,True,1,1,False,"single string, hotter than peers",862.1424
+1422-2,1422,20695.9167,20696.1667,4,0.0014,True,,-1.1206,True,1,1,False,"single string, no visible precursor",862.3299
+1422-2,1422,20699.8333,20704.6667,11,0.0033,False,,3.8455,True,1,1,False,"single string, no visible precursor",862.4931
+1422-2,1422,20717.8333,20718.9167,14,0.006,True,0.3687,1.7596,True,1,1,False,"single string, no visible precursor",863.2431
+1422-2,1422,20740.3333,20741.4167,14,0.0081,True,0.3767,2.7775,True,2,2,False,several blocks together,864.1806
+1421-1,1421,20740.4167,20740.5833,3,0.0017,True,0.3209,-4.23,True,2,2,False,several blocks together,864.184
+1421-1,1421,20740.75,20740.9167,3,0.0017,True,0.3222,-5.538,True,1,1,False,"single string, no visible precursor",864.1979
+1421-1,1421,20741.4167,20741.5833,3,0.0017,True,0.3761,-8.6421,True,1,1,False,"single string, no visible precursor",864.2257
+1422-2,1422,20744.5,20745.0,7,0.0034,True,0.5715,2.7391,True,1,1,False,"single string, no visible precursor",864.3542
+1422-2,1422,20760.0,20761.1667,5,0.0018,False,0.1926,1.4859,True,1,1,False,"single string, no visible precursor",865.0
+1422-2,1422,20765.5833,20766.6667,13,0.0058,True,0.254,2.4986,True,1,1,False,"single string, no visible precursor",865.2326
+1422-2,1422,20768.6667,20769.0,5,0.0023,True,0.5508,2.1926,True,1,1,False,"single string, no visible precursor",865.3611
+1422-2,1422,20777.9167,20778.5,8,0.0038,False,,3.6907,True,1,1,False,"single string, no visible precursor",865.7465
+1422-2,1422,20788.75,20790.0,16,0.0084,True,0.4673,4.5718,True,1,1,False,"single string, no visible precursor",866.1979
+1422-2,1422,20792.6667,20793.0,5,0.0022,True,0.6351,5.4555,True,1,1,False,"single string, no visible precursor",866.3611
+1422-2,1422,20796.6667,20797.75,12,0.005,False,0.5246,2.4314,True,1,1,False,"single string, no visible precursor",866.5278
+1422-2,1422,20801.9167,20802.6667,10,0.005,False,,2.3978,True,1,1,False,"single string, no visible precursor",866.7465
+1422-2,1422,20811.1667,20812.25,14,0.0078,True,0.1873,3.4543,True,1,1,False,"single string, no visible precursor",867.1319
+1422-2,1422,20825.9167,20827.0833,15,0.0083,False,0.4813,2.7203,True,1,1,False,"single string, no visible precursor",867.7465
+1422-2,1422,20836.3333,20837.4167,14,0.0069,True,0.442,4.6446,True,1,1,False,"single string, no visible precursor",868.1806
+1422-2,1422,20839.0833,20840.1667,14,0.0041,True,0.5945,1.2305,True,1,1,False,"single string, no visible precursor",868.2951
+1421-4,1421,20840.25,20840.8333,8,0.0018,True,0.8417,2.5072,False,1,1,False,"single string, no visible precursor",868.3438
+1422-2,1422,20850.0,20850.5,7,0.0025,False,,1.8487,True,1,1,False,"single string, no visible precursor",868.75
+1422-2,1422,20859.0,20859.3333,5,0.002,True,,2.4204,True,1,1,False,"single string, no visible precursor",869.125
+1422-2,1422,20873.0833,20874.1667,14,0.0051,False,0.8165,4.7365,True,1,1,False,"single string, no visible precursor",869.7118
+1422-2,1422,20875.8333,20884.25,20,0.0086,False,0.5494,2.5868,True,1,1,False,"single string, no visible precursor",869.8264
+1422-2,1422,20886.5833,20887.9167,6,0.0016,False,0.6825,-1.2029,True,1,1,False,"single string, no visible precursor",870.2743
+1422-2,1422,20898.9167,20900.0,14,0.0076,False,0.5278,2.2181,True,1,1,False,"single string, no visible precursor",870.7882
+1422-2,1422,20903.9167,20905.0,4,0.0011,True,0.5994,1.5204,True,1,1,False,"single string, no visible precursor",870.9965
+1422-2,1422,20909.6667,20910.0,5,0.0022,True,0.5966,1.2,True,1,1,False,"single string, no visible precursor",871.2361
+1421-4,1421,20912.1667,20912.9167,10,0.0032,True,0.8423,4.3479,False,1,1,False,"single string, no visible precursor",871.3403
+1422-2,1422,20912.4167,20912.9167,7,0.0023,True,0.8372,2.4137,True,1,1,False,"single string, no visible precursor",871.3507
+1422-2,1422,20917.6667,20918.1667,7,0.003,False,0.568,2.0103,True,1,1,False,"single string, no visible precursor",871.5694
+1422-2,1422,20922.5833,20922.75,3,0.0017,False,0.5439,2.2498,True,1,1,False,"single string, no visible precursor",871.7743
+1422-2,1422,20928.6667,20929.75,14,0.0081,False,0.592,-1.6518,True,1,1,False,"single string, no visible precursor",872.0278
+1422-2,1422,20931.4167,20932.5,14,0.0081,True,0.5568,-0.909,True,1,1,False,"single string, no visible precursor",872.1424
+1422-2,1422,20945.8333,20946.9167,14,0.0079,False,0.6176,1.4143,True,1,1,False,"single string, no visible precursor",872.7431
+1422-2,1422,20952.5,20953.0,7,0.0034,False,0.4835,-0.7805,True,1,1,False,"single string, no visible precursor",873.0208
+1422-2,1422,20958.5833,20959.0,6,0.0029,False,0.7393,-0.1452,True,1,1,False,"single string, no visible precursor",873.2743
+1426-2,1426,21033.75,21034.6667,12,0.0056,True,0.521,5.3042,True,1,1,False,"single string, no visible precursor",876.4062
+1426-2,1426,21036.0,21042.3333,30,0.0143,False,0.4864,6.9103,True,1,1,False,"single string, no visible precursor",876.5
+1426-2,1426,21048.3333,21049.3333,13,0.0069,True,0.2221,13.9927,True,1,1,False,"single string, hotter than peers",877.0139
+1426-2,1426,21053.0833,21054.0,12,0.0063,False,0.3014,11.5876,True,1,1,False,"single string, hotter than peers",877.2118
+1426-2,1426,21057.0,21057.9167,12,0.0066,True,0.3997,8.1104,True,1,1,False,"single string, hotter than peers",877.375
+1421-4,1421,21079.5833,21079.9167,5,0.0026,True,0.8491,3.2264,False,1,1,False,"single string, no visible precursor",878.316
+1422-2,1422,21095.25,21096.3333,13,0.0067,True,0.0737,4.3843,True,1,1,False,"single string, no visible precursor",878.9688
+1422-2,1422,21100.25,21101.3333,14,0.0077,True,0.2809,0.9243,True,1,1,False,"single string, no visible precursor",879.1771
+1421-4,1421,21103.9167,21132.75,89,0.0398,True,,3.3719,True,4,1,False,one block together,879.3299
+1421-1,1421,21103.9167,21109.0,33,0.0187,True,,3.0559,True,4,1,False,one block together,879.3299
+1421-2,1421,21103.9167,21109.0,33,0.0187,True,,4.8312,True,4,1,False,one block together,879.3299
+1421-3,1421,21103.9167,21109.0,33,0.0187,True,,8.5607,True,4,1,False,one block together,879.3299
+1422-2,1422,21107.4167,21108.25,10,0.0061,False,0.5836,5.1556,True,1,1,False,"single string, no visible precursor",879.4757
+1422-2,1422,21112.75,21113.0,4,0.0014,True,0.4822,2.9785,True,1,1,False,"single string, no visible precursor",879.6979
+1426-2,1426,21123.0,21123.6667,9,0.0037,True,,8.2929,True,1,1,False,"single string, hotter than peers",880.125
+1421-3,1421,21130.9167,21132.75,9,0.0018,False,,2.6852,True,7,2,False,several blocks together,880.4549
+1421-1,1421,21130.9167,21132.75,9,0.0018,False,,1.0397,True,7,2,False,several blocks together,880.4549
+1421-2,1421,21130.9167,21132.75,9,0.0018,False,,1.3155,True,7,2,False,several blocks together,880.4549
+1426-1,1426,21130.9167,21132.75,9,0.0018,False,0.8893,-1.3929,True,7,2,False,several blocks together,880.4549
+1426-3,1426,21130.9167,21132.75,9,0.0018,False,0.8853,-1.7714,True,7,2,False,several blocks together,880.4549
+1426-2,1426,21130.9167,21132.75,9,0.0018,False,0.432,7.1354,True,7,2,False,several blocks together,880.4549
+1426-4,1426,21130.9167,21132.75,9,0.0018,False,0.8818,2.924,True,7,2,False,several blocks together,880.4549
+1421-4,1421,21166.4167,21168.0,20,0.0117,False,0.201,4.8016,False,1,1,False,"single string, no visible precursor",881.934
